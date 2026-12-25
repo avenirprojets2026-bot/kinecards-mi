@@ -90,7 +90,7 @@
     "L'apex du coccyx"
    ],
    "skill": "articulation",
-   "struct": "os_coxal",
+   "struct": "symphyse_pubienne",
    "why": "Les deux pubis se font face en avant, reliés par la symphyse pubienne. L'os coxal droit s'y articule donc avec le gauche.",
    "whySrc": "ia",
    "tip": null,
@@ -280,7 +280,7 @@
     "Obturateur externe, obturateur interne et iliaque"
    ],
    "skill": "insertion",
-   "struct": "os_coxal",
+   "struct": "crete_externe",
    "why": "Ce sont les muscles larges de l'abdomen.",
    "whySrc": "v1",
    "tip": "De dehors en dedans : oblique Externe, oblique Interne, Transverse.",
@@ -299,7 +299,7 @@
     "L'iliaque"
    ],
    "skill": "insertion",
-   "struct": "os_coxal",
+   "struct": "crete_externe",
    "why": "L'oblique externe est le plus superficiel des trois muscles larges : il prend la lèvre la plus externe.",
    "whySrc": "ia",
    "tip": "De dehors en dedans : oblique Externe, oblique Interne, Transverse.",
@@ -318,7 +318,7 @@
     "Le petit glutéal"
    ],
    "skill": "insertion",
-   "struct": "os_coxal",
+   "struct": "crete_intermediaire",
    "why": "L'oblique interne est pris entre l'oblique externe et le transverse : il occupe donc la lèvre du milieu.",
    "whySrc": "ia",
    "tip": "Piège : oblique INTERNE, mais lèvre INTERMÉDIAIRE.",
@@ -337,7 +337,7 @@
     "Le moyen glutéal"
    ],
    "skill": "insertion",
-   "struct": "os_coxal",
+   "struct": "crete_interne",
    "why": "Le transverse est le plus profond des trois muscles larges : il prend la lèvre la plus interne.",
    "whySrc": "ia",
    "tip": "Piège : la lèvre interne n'est pas celle de l'oblique interne.",
@@ -394,7 +394,7 @@
     "Le ligament ilio-fémoral"
    ],
    "skill": "insertion",
-   "struct": "os_coxal",
+   "struct": "lig_sacro_epineux",
    "why": "Le ligament sacro-épineux va du sacrum à l'épine sciatique. Il sépare les deux échancrures et les transforme en foramens.",
    "whySrc": "ia",
    "tip": "Sacro-ÉPINEUX va à l'ÉPINE.",
@@ -413,7 +413,7 @@
     "Le ligament pubo-fémoral"
    ],
    "skill": "insertion",
-   "struct": "os_coxal",
+   "struct": "lig_sacro_tuberal",
    "why": "À ne pas confondre avec le sacro-épineux, qui va à l'épine sciatique.",
    "whySrc": "v1",
    "tip": "Sacro-TUBÉRal va à la TUBÉRosité.",
@@ -679,7 +679,7 @@
     "Le pecten du pubis"
    ],
    "skill": "terminologie",
-   "struct": "os_coxal",
+   "struct": "labrum",
    "why": "Le labrum est un anneau de fibrocartilage fixé au bord de l'acétabulum. Il approfondit la cavité et stabilise la tête fémorale.",
    "whySrc": "ia",
    "tip": null,
@@ -698,7 +698,7 @@
     "Le ligament sacro-épineux"
    ],
    "skill": "terminologie",
-   "struct": "os_coxal",
+   "struct": "membrane_obturatrice",
    "why": "La membrane obturatrice ferme presque tout le foramen. Elle laisse un passage en haut, au niveau du sillon obturateur.",
    "whySrc": "ia",
    "tip": null,
@@ -1249,7 +1249,7 @@
     "Le tractus ilio-tibial et le tendon quadricipital"
    ],
    "skill": "fonction",
-   "struct": "lig_plantaire_long",
+   "struct": "aponevrose_plantaire",
    "why": "Le fascia plantaire et les ligaments se tendent quand la voûte s'aplatit, puis rendent l'énergie : ils travaillent comme un ressort.",
    "whySrc": "ia",
    "tip": null,

@@ -1,15 +1,15 @@
 # Ressources anatomiques et coûts
 
 ## Utilisé : 0 €
-BodyParts3D 3.0 : 48 os, ligaments et muscles. Z-Anatomy : 47 nerfs, artères et veines, sous CC BY-SA 4.0. Les versions de Z-Anatomy publiées à partir de 2027 seront interdites d'usage commercial : garder la copie actuelle.
+BodyParts3D 3.0 : 48 os, ligaments et muscles. Z-Anatomy : 47 nerfs, artères et veines, 49 zones d'insertion, 3 lèvres de crête et 6 ligaments, sous CC BY-SA 4.0. Les versions de Z-Anatomy publiées à partir de 2027 seront interdites d'usage commercial : garder la copie actuelle.
 
 ## Manquant
-Nerf glutéal inférieur, capsules, labrum, membrane obturatrice, ligaments de la hanche et sacro-iliaques, fascia plantaire, muscles intrinsèques du pied, zones d'insertion.
+Nerf glutéal inférieur, capsules, ligaments de la hanche et sacro-iliaques, muscles intrinsèques du pied, quelques insertions.
 
 ## Pistes
 | Ressource | Coût | Remarque |
 |---|---|---|
-| Z-Anatomy | Gratuit, CC BY-SA 4.0 | Contient aussi labrum, membrane obturatrice, ligaments sacro-épineux et sacro-tubéral, aponévrose plantaire, insertions musculaires. **Suite conseillée** |
+| Z-Anatomy | Gratuit, CC BY-SA 4.0 | Contient aussi les ligaments de la hanche et sacro-iliaques. **Suite conseillée** |
 | TurboSquid, jambe masculine | 59 $ affichés | Un seul modèle ; contenu et droit d'usage web à vérifier |
 | TurboSquid, anatomie complète | 419 à 749 $ affichés | Idem |
 | Zygote | Sur devis | Référence professionnelle |

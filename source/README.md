@@ -5,7 +5,7 @@ Application de révision d'anatomie du bassin et du membre inférieur (Bloc 1 ki
 ## Démarrer
     npm install
     npm run dev       # développement
-    npm test          # 29 tests unitaires
+    npm test          # 31 tests unitaires
     npm run build     # produit dist/, prêt à héberger
     python3 tests/parcours.py   # parcours complet dans Chromium (Playwright requis)
 

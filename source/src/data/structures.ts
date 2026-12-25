@@ -1,5 +1,5 @@
 // Fiches des structures de l'atlas. Textes rédigés comme COMPLÉMENTS PÉDAGOGIQUES, en attente de validation par un enseignant.
-export type Layer = "os" | "lien" | "sup" | "prof" | "nerf" | "artere" | "veine";
+export type Layer = "os" | "lien" | "sup" | "prof" | "nerf" | "artere" | "veine" | "crete" | "zone";
 export const THIN: Layer[] = ["nerf", "artere", "veine"];
 export interface Struct { id: string; fr: string; la: string; layer: Layer; region: string; rarity: number; o?: string; t?: string; n?: string; r?: string; a?: string[]; txt?: string; quiz?: boolean; rows?: [string, string][] }
 const os = (id: string, fr: string, la: string, region: string, rarity: number, txt: string, quiz = true): Struct => ({ id, fr, la, layer: "os", region, rarity, txt, quiz });
@@ -55,6 +55,16 @@ mu("tibial_anterieur","Tibial antérieur","M. tibialis anterior","sup","Jambe",1
 mu("gastrocnemien","Gastrocnémien","M. gastrocnemius","sup","Jambe",1,"Condyles médial et latéral du fémur","Calcanéus, par le tendon calcanéen","Nerf tibial","S1, S2",["Flexion plantaire de cheville","Flexion de genou"]),
 mu("soleaire","Soléaire","M. soleus","prof","Jambe",1,"Tête de la fibula et ligne du soléaire du tibia","Calcanéus, par le tendon calcanéen","Nerf tibial","S1, S2",["Flexion plantaire de cheville"]),
 mu("long_fibulaire","Long fibulaire","M. fibularis longus","sup","Jambe",2,"Tête et face latérale de la fibula","Cunéiforme médial et base du 1er métatarsien","Nerf fibulaire superficiel","L5, S1",["Éversion du pied","Flexion plantaire de cheville"]),
+// Compléments du bassin et du pied
+lien("labrum","Labrum acétabulaire","Labrum acetabuli","Hanche",3,"Anneau de fibrocartilage fixé au bord de l'acétabulum. Il approfondit la cavité et stabilise la tête du fémur."),
+lien("membrane_obturatrice","Membrane obturatrice","Membrana obturatoria","Bassin",3,"Ferme le foramen obturé, sauf en haut, où passe le canal obturateur. Les deux obturateurs s'y insèrent."),
+lien("lig_sacro_epineux","Ligament sacro-épineux","Ligamentum sacrospinale","Bassin",3,"Tendu du sacrum et du coccyx à l'épine sciatique. Il sépare la grande et la petite échancrure."),
+lien("lig_sacro_tuberal","Ligament sacro-tubéral","Ligamentum sacrotuberale","Bassin",3,"Tendu du sacrum et de l'arrière de l'ilium à la tubérosité ischiatique, en arrière du ligament sacro-épineux."),
+lien("symphyse_pubienne","Symphyse pubienne","Symphysis pubica","Bassin",2,"Disque de fibrocartilage qui unit les deux pubis, dans le plan médian."),
+lien("aponevrose_plantaire","Fascia plantaire","Aponeurosis plantaris","Pied",2,"Bande fibreuse tendue du calcanéus aux orteils. Elle soutient la voûte et amortit les chocs."),
+{ id: "crete_externe", fr: "Lèvre externe de la crête iliaque", la: "Labium externum cristae iliacae", layer: "crete", region: "Bassin", rarity: 0, txt: "Insertion de l'oblique externe." },
+{ id: "crete_intermediaire", fr: "Lèvre intermédiaire de la crête iliaque", la: "Linea intermedia cristae iliacae", layer: "crete", region: "Bassin", rarity: 0, txt: "Insertion de l'oblique interne." },
+{ id: "crete_interne", fr: "Lèvre interne de la crête iliaque", la: "Labium internum cristae iliacae", layer: "crete", region: "Bassin", rarity: 0, txt: "Insertion du transverse." },
 // Nerfs
 fin("n_femoral","Nerf fémoral","N. femoralis","nerf","Cuisse",2,["Racines","L2, L3, L4"],["Trajet","Longe le psoas, passe sous le ligament inguinal, en dehors de l'artère fémorale"],["Sensibilité","Face antérieure de la cuisse"]),
 fin("n_saphene","Nerf saphène","N. saphenus","nerf","Jambe",2,["Racines","L3, L4"],["Trajet","Branche sensitive du nerf fémoral. Suit l'artère fémorale, puis la grande veine saphène à la jambe"],["Sensibilité","Face médiale de la jambe et du pied"]),
@@ -111,6 +121,6 @@ export const NERVE: Record<string, string> = { moyen_gluteal: "n_gluteal_sup", p
 export const musclesOf = (id: string) => Object.keys(NERVE).filter(m => NERVE[m] === id);
 export const S = Object.fromEntries(STRUCTS.map(s => [s.id, s])) as Record<string, Struct>;
 export const COLLECT = STRUCTS.filter(s => s.quiz);
-export const LAYERS: [Layer, string][] = [["os", "Os"], ["lien", "Ligaments et tendons"], ["prof", "Muscles profonds"], ["sup", "Muscles superficiels"], ["nerf", "Nerfs"], ["artere", "Artères"], ["veine", "Veines"]];
+export const LAYERS: [Layer, string][] = [["os", "Os"], ["lien", "Ligaments et tendons"], ["prof", "Muscles profonds"], ["sup", "Muscles superficiels"], ["nerf", "Nerfs"], ["artere", "Artères"], ["veine", "Veines"], ["crete", "Lèvres de la crête iliaque"], ["zone", "Zones d'insertion"]];
 export const RARITY = ["", "Commune", "Rare", "Épique", "Légendaire", "Mythique"];
 S.piriforme.rarity = 5;

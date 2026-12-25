@@ -1,15 +1,22 @@
 import { useEffect, useMemo, useRef, useState } from "react";
 import { Box, Check, Flag, Lightbulb, X } from "lucide-react";
 import { BY_ID, SOURCES, explainChoice, type Card } from "../data/cards";
-import { S } from "../data/structures";
+import { S, STRUCTS } from "../data/structures";
 import { answer, daysToExam, guessKind, KINDS, MODES, multiOptions, options, sameAnswer, weak, writable, type Item } from "../engine/learn";
 import { delay, preview, Rating, type Grade } from "../engine/srs";
+import { zonesOf } from "../data/zones";
 import { questionScene } from "../three/scene";
 import type { Viewer } from "../three/viewer";
 import { act, Bar, feel, get, plural, Sheet, still, useS } from "./kit";
 import { Stage } from "./Stage";
+const BONES = STRUCTS.filter(s => s.layer === "os").map(s => s.id);
+/** Zone d'insertion seule sur l'os, cadrée assez large pour situer l'os. */
+export const showZone = (v: Viewer, z: string) => { v.only = new Set(BONES); v.zones = new Set([z]); v.sel = z; const b = v.box([z]), d = Math.max(b.max.x - b.min.x, b.max.y - b.min.y, b.max.z - b.min.z); v.minSpan = Math.min(2.2, Math.max(0.9, d * 3)); v.apply(); return { around: [z] }; };
+/** Le muscle en transparence, avec ses insertions sur les os. */
+export const showInsertions = (v: Viewer, m: string) => { v.only = new Set([...BONES, m]); v.zones = new Set(zonesOf(m)); v.fade = new Map([[m, 0.18]]); v.sel = null; v.apply(); };
+export const Legend = () => <ul className="legend2"><li><i className="dot" style={{ background: "#f0484f" }} />Origine</li><li><i className="dot" style={{ background: "#2f9bf0" }} />Terminaison</li></ul>;
 export const showOnly = (v: Viewer, id: string, color = true) => { const q = questionScene(id); v.only = q.vis; v.sel = color ? id : null; v.apply(); return q; };
-export const See3D = ({ id, onClose }: { id: string; onClose: () => void }) => <Sheet title={S[id].fr} onClose={onClose} wide><p className="muted it">{S[id].la}</p><Stage className="tall" fallback={id} setup={v => { const q = showOnly(v, id); v.randomView(id, q.around); v.spin = !still(); }} /><p>{S[id].txt ?? `Origine : ${S[id].o}. Terminaison : ${S[id].t}.`}</p></Sheet>;
+export const See3D = ({ id, onClose, ins }: { id: string; onClose: () => void; ins?: boolean }) => <Sheet title={S[id].fr} onClose={onClose} wide><p className="muted it">{S[id].la}</p><Stage className="tall" fallback={id} setup={v => { if (ins && zonesOf(id).length) { showInsertions(v, id); v.randomView(zonesOf(id)[0], [id]); } else { const q = showOnly(v, id); v.randomView(id, q.around); } v.spin = !still(); }} />{ins && zonesOf(id).length > 0 && <Legend />}<p>{S[id].txt ?? `Origine : ${S[id].o}. Terminaison : ${S[id].t}.`}</p></Sheet>;
 export function Report({ c, onClose }: { c: Card; onClose: () => void }) { const [t, set] = useState(""), [ok, done] = useState(false); return <Sheet title="Signaler cette question" onClose={onClose}>{ok ? <p>Signalement enregistré sur cet appareil. Tu le retrouveras dans Profil, puis Données, et dans ta sauvegarde exportée.</p> : <><p className="muted">{c.id} · {c.q}</p><label htmlFor="rep">Qu'est-ce qui pose problème ?</label><textarea id="rep" rows={4} value={t} onChange={e => set(e.target.value)} placeholder="Exemple : mon cours donne une autre réponse, page 12." /><button className="primary" disabled={!t.trim()} onClick={() => { act(s => { s.reports.push({ t: Date.now(), id: c.id, txt: t.trim() }); }); done(true); }}>Enregistrer</button></>}</Sheet>; }
 /** Boutons de réponse communs aux QCM. */
 export const Choices = ({ opts, good, chosen, multi, sel, on, off }: { opts: string[]; good: string[]; chosen?: string[]; multi?: boolean; sel?: string[]; on: (o: string) => void; off?: boolean }) => <div className="choices">{opts.map(o => { const show = !!chosen, g = good.includes(o), p = (chosen ?? sel ?? []).includes(o); return <button key={o} disabled={show || off} aria-pressed={multi ? p : undefined} className={show ? (g ? "good" : p ? "bad" : "dim") : p ? "on" : ""} onClick={() => on(o)}><span>{o}</span>{show && g && <Check size={18} aria-label="Bonne réponse" />}{show && !g && p && <X size={18} aria-label="Ton choix" />}</button>; })}</div>;
@@ -36,7 +43,7 @@ export function Session({ items, title, onEnd, onAgain }: { items: Item[]; title
     let gain = { xp: 0, atp: 0 }; act(s => { gain = answer(s, { id: c.id, m: mode, ok, ms: ms || Date.now() - t0.current, obs, g, chosen, kind }); });
     setSum(x => ({ ok: x.ok + +ok, n: x.n + 1, xp: x.xp + gain.xp, atp: x.atp + gain.atp, miss: ok ? x.miss : [...new Set([...x.miss, c.id])] }));
     // Question de consolidation : la fiche ratée revient quelques questions plus loin, sous une autre forme.
-    if (!ok && !it.retry) { const alt: Item = { card: c, retry: true, mode: c.visual ? (mode === "nomme" ? "touche" : "nomme") : mode === "qcm" ? (writable(c) ? "ecrit" : c.multi ? "multi" : c.a.length > 90 ? "qcm" : "vf") : "qcm" }; setList(l => { const n = [...l]; n.splice(Math.min(n.length, i + 4), 0, alt); return n; }); }
+    if (!ok && !it.retry) { const alt: Item = { card: c, retry: true, mode: c.visual ? (mode === "nomme" && !c.zone ? "touche" : "nomme") : mode === "qcm" ? (writable(c) ? "ecrit" : c.multi ? "multi" : c.a.length > 90 ? "qcm" : "vf") : "qcm" }; setList(l => { const n = [...l]; n.splice(Math.min(n.length, i + 4), 0, alt); return n; }); }
     setR(null); setFlip(false); setSel([]); setTxt(""); setMs(0); t0.current = Date.now(); setI(i + 1); scrollTo(0, 0);
   };
   if (!items.length) return <div className="page narrow"><h1>Rien à revoir ici</h1><p>Aucune question ne correspond à ces filtres pour le moment.</p><button className="primary" onClick={onEnd}>Retour</button></div>;
@@ -47,7 +54,7 @@ export function Session({ items, title, onEnd, onAgain }: { items: Item[]; title
   return <div className="play"><header><button className="ghost" onClick={() => sum.n ? setQuit(true) : onEnd()}>Quitter</button><Bar v={i / list.length} /><span className="num">{i + 1}/{list.length}</span></header>
     <main className="narrow" key={i}><p className="meta"><span>{it.retry ? "Consolidation" : c.ch}</span><span>{MODES[mode]}</span></p>
       <h1 className="q">{mode === "touche" ? <>Touche : <b>{c.a}</b></> : mode === "multi" ? <>{c.q} <small>Plusieurs réponses</small></> : c.q}</h1>
-      {vis && <Stage k={String(i) + (r ? "r" : "")} fallback={c.struct} setup={v => { if (!r) { const q = showOnly(v, c.struct, mode === "nomme"); v.randomView(c.struct, q.around); } else { v.sel = c.struct; v.apply(); } v.onPick = mode === "touche" && !r ? id => { if (id) say(id === c.struct || (c.struct === "os_coxal" && id === "os_coxal_g"), S[id].fr); } : undefined; return () => { v.onPick = undefined; }; }} />}
+      {vis && <Stage k={String(i) + (r ? "r" : "")} fallback={c.struct} setup={v => { if (c.zone) { if (!r) v.randomView(c.zone, showZone(v, c.zone).around); else { v.only!.add(c.struct); v.fade.set(c.struct, 0.4); v.apply(); } } else if (!r) { const q = showOnly(v, c.struct, mode === "nomme"); v.randomView(c.struct, q.around); } else { v.sel = c.struct; v.apply(); } v.onPick = mode === "touche" && !r ? id => { if (id) say(id === c.struct || (c.struct === "os_coxal" && id === "os_coxal_g"), S[id].fr); } : undefined; return () => { v.onPick = undefined; }; }} />}
       {mode === "touche" && !r && <><p className="muted">Fais tourner le modèle, puis touche la structure.</p><button className="link" onClick={() => say(false, "")}>Je ne la trouve pas</button></>}
       {(mode === "qcm" || mode === "nomme") && <Choices opts={opts} good={[c.a]} chosen={r ? [r.chosen] : undefined} on={o => say(o === c.a, o)} />}
       {mode === "multi" && <><Choices multi opts={opts} good={c.multi!} chosen={r ? sel : undefined} sel={sel} on={o => { feel("tap"); setSel(x => x.includes(o) ? x.filter(y => y !== o) : [...x, o]); }} />{!r && <button className="primary" disabled={!sel.length} onClick={() => say(sel.length === c.multi!.length && c.multi!.every(m => sel.includes(m)), sel.join(", "))}>Valider</button>}</>}
@@ -60,7 +67,7 @@ export function Session({ items, title, onEnd, onAgain }: { items: Item[]; title
         {r && <>{!r.ok && mode === "ecrit" && r.chosen && <button onClick={() => next(Rating.Hard, true)}>Ma réponse était équivalente</button>}{r.ok && mode !== "ecrit" && mode !== "touche" && <button onClick={() => next(Rating.Again, false, "Réponse devinée")}>J'ai deviné</button>}<button className="primary" autoFocus onClick={() => next(r.ok ? Rating.Good : Rating.Again, r.ok, r.chosen)}>Continuer</button></>}
         {mode === "flash" && flip && <div className="rate" role="group" aria-label="Comment était-ce ?">{(["À revoir", "Difficile", "Bien", "Facile"] as const).map((t, k) => <button key={t} className={"r" + k} onClick={() => { feel(k ? "ok" : "no"); next((k + 1) as Grade, k > 0, "", false); }}><b>{t}</b><small>{delay(pv[k])}</small></button>)}</div>}
       </div></main>
-    {m3 && <See3D id={c.struct} onClose={() => set3(false)} />}{rep && <Report c={c} onClose={() => setRep(false)} />}
+    {m3 && <See3D ins={c.skill === "insertion"} id={c.struct} onClose={() => set3(false)} />}{rep && <Report c={c} onClose={() => setRep(false)} />}
     {quit && <Sheet title="Quitter la séance ?" onClose={() => setQuit(false)}><p>Tes {plural(sum.n, "réponse")} sont déjà enregistrées.</p><div className="row"><button className="primary" onClick={() => setQuit(false)}>Continuer la séance</button><button onClick={onEnd}>Quitter</button></div></Sheet>}</div>;
 }
 /* ---------- Défi Chrono ---------- */

@@ -1,0 +1,164 @@
+{
+ "o-grand_gluteal": [
+  "os_coxal"
+ ],
+ "o-moyen_gluteal": [
+  "os_coxal"
+ ],
+ "o-petit_gluteal": [
+  "os_coxal"
+ ],
+ "o-tfl": [
+  "os_coxal"
+ ],
+ "o-sartorius": [
+  "os_coxal"
+ ],
+ "o-droit_femoral": [
+  "os_coxal"
+ ],
+ "o-vaste_lateral": [
+  "femur"
+ ],
+ "o-vaste_medial": [
+  "femur"
+ ],
+ "o-vaste_intermediaire": [
+  "femur"
+ ],
+ "o-gracile": [
+  "os_coxal"
+ ],
+ "o-long_adducteur": [
+  "os_coxal"
+ ],
+ "o-grand_adducteur": [
+  "os_coxal"
+ ],
+ "o-pectine": [
+  "os_coxal"
+ ],
+ "o-biceps_femoral": [
+  "os_coxal"
+ ],
+ "o-semi_tendineux": [
+  "os_coxal"
+ ],
+ "o-semi_membraneux": [
+  "os_coxal"
+ ],
+ "o-iliaque": [
+  "os_coxal"
+ ],
+ "o-piriforme": [
+  "sacrum"
+ ],
+ "o-obturateur_interne": [
+  "os_coxal"
+ ],
+ "o-obturateur_externe": [
+  "os_coxal"
+ ],
+ "o-carre_femoral": [
+  "os_coxal"
+ ],
+ "o-jumeaux": [
+  "os_coxal"
+ ],
+ "o-poplite": [
+  "femur"
+ ],
+ "o-tibial_anterieur": [
+  "tibia"
+ ],
+ "o-gastrocnemien": [
+  "femur"
+ ],
+ "o-soleaire": [
+  "tibia",
+  "fibula"
+ ],
+ "o-long_fibulaire": [
+  "fibula"
+ ],
+ "t-grand_gluteal": [
+  "femur"
+ ],
+ "t-moyen_gluteal": [
+  "femur"
+ ],
+ "t-sartorius": [
+  "tibia"
+ ],
+ "t-droit_femoral": [
+  "tibia",
+  "patella"
+ ],
+ "t-vaste_lateral": [
+  "tibia",
+  "patella"
+ ],
+ "t-vaste_medial": [
+  "tibia",
+  "patella"
+ ],
+ "t-vaste_intermediaire": [
+  "tibia",
+  "patella"
+ ],
+ "t-gracile": [
+  "tibia"
+ ],
+ "t-long_adducteur": [
+  "femur"
+ ],
+ "t-grand_adducteur": [
+  "femur"
+ ],
+ "t-pectine": [
+  "femur"
+ ],
+ "t-biceps_femoral": [
+  "fibula"
+ ],
+ "t-semi_tendineux": [
+  "tibia"
+ ],
+ "t-semi_membraneux": [
+  "tibia"
+ ],
+ "t-iliaque": [
+  "femur"
+ ],
+ "t-grand_psoas": [
+  "femur"
+ ],
+ "t-piriforme": [
+  "femur"
+ ],
+ "t-carre_femoral": [
+  "femur"
+ ],
+ "t-poplite": [
+  "tibia"
+ ],
+ "t-tibial_anterieur": [
+  "cuneiformes",
+  "metatarsiens"
+ ],
+ "t-gastrocnemien": [
+  "calcaneus"
+ ],
+ "t-soleaire": [
+  "calcaneus"
+ ],
+ "crete_externe": [
+  "os_coxal"
+ ],
+ "crete_intermediaire": [
+  "os_coxal"
+ ],
+ "crete_interne": [
+  "os_coxal"
+ ]
+}

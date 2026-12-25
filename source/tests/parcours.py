@@ -3,6 +3,10 @@ import sys, json, subprocess, time
 from playwright.sync_api import sync_playwright
 OUT=sys.argv[1] if len(sys.argv)>1 else "/tmp"; srv=subprocess.Popen(["python3","-m","http.server","8124","-d","dist"],stdout=subprocess.DEVNULL,stderr=subprocess.DEVNULL); time.sleep(1)
 R=[]; ok=lambda n,c,d="":(R.append((n,bool(c),d)),print("OK " if c else "KO ",n,d))
+def px(n):
+  from PIL import Image; import numpy as np; a=np.asarray(Image.open(f"{OUT}/{n}.png").convert("RGB")).astype(int)[110:560]; return a[...,0],a[...,1],a[...,2]
+def teinte(n): r,v,b=px(n); return int(((r>150)&(r>v*1.7)&(r>b*1.4)).sum()),int(((b>130)&(b>r*1.7)&(b>v*1.15)).sum())
+def teal(n): r,v,b=px(n); return int(((v>120)&(v>r*1.5)&(b>r*1.4)).sum())
 ST="""()=>new Promise(r=>{const q=indexedDB.open('kinecards',1);q.onsuccess=()=>{const g=q.result.transaction('kv').objectStore('kv').get('kinecards_v2_state');g.onsuccess=()=>{q.result.close();r(JSON.parse(g.result))}}})"""
 try:
   with sync_playwright() as p:
@@ -49,6 +53,10 @@ try:
     btn("Rechercher").click(); g.fill("#as","nerf sciatique"); btn("Nerf sciatique").first.click(); g.wait_for_timeout(1500); ok("Fiche du nerf sciatique","L4 à S3" in g.inner_text(".info") and "Semi-tendineux" in g.inner_text(".info")); shot("12c-sciatique")
     g.locator(".links button",has_text="Semi-tendineux").click(); g.wait_for_timeout(700); btn("Voir son nerf").click(); g.wait_for_timeout(1500); ok("Du muscle à son nerf",g.inner_text(".info h2")=="Nerf sciatique"); shot("12d-duo"); btn("Tout réinitialiser").click(); g.wait_for_timeout(900); shot("12e-tout")
     tab("Entraînement"); g.get_by_role("group",name="Chapitres").get_by_role("button",name="Nerfs & vaisseaux").click(); g.locator(".make .big").click(); g.wait_for_selector(".stage canvas"); g.wait_for_timeout(1800); shot("12f-question"); g.locator(".choices button").first.click(); g.wait_for_selector(".lesson"); btn("Continuer",exact=True).click(); btn("Quitter").first.click(); g.locator(".sheet button",has_text="Quitter").last.click(); ok("Séance nerfs et vaisseaux",st()["log"][-1]["id"][:5] in("3D-n_","3D-a_","3D-v_","3D-qu"))
+    # insertions
+    tab("Atlas"); g.wait_for_timeout(1500); btn("Rechercher").click(); g.fill("#as","iliaque"); g.locator(".find button",has_text="M. iliacus").click(); g.wait_for_timeout(1200); btn("Voir ses insertions").click(); g.wait_for_timeout(900); ok("Insertions du muscle","Origine" in g.inner_text(".ins")); shot("12g-insertions"); btn("Tout réinitialiser").click(); btn("Couches").click(); g.locator(".panel .chips").first.get_by_role("button",name="Zones d'insertion").click(); btn("Couches").click(); g.wait_for_timeout(1200); shot("12h-zones"); ok("Zones rouges et bleues réellement affichées",min(teinte("12h-zones"))>150,str(teinte("12h-zones")))
+    btn("Rechercher").click(); g.fill("#as","lèvre interm"); g.locator(".find button").first.click(); g.wait_for_timeout(1400); ok("Lèvres de la crête iliaque","oblique interne" in g.inner_text(".info")); shot("12i-crete"); btn("Rechercher").click(); g.fill("#as","sacro-tub"); g.locator(".find button").first.click(); g.wait_for_timeout(1400); shot("12j-sacrotuberal")
+    tab("Entraînement"); g.get_by_role("group",name="Chapitres").get_by_role("button",name="Zones d'insertion").click(); g.locator(".make .big").click(); g.wait_for_selector(".stage canvas"); g.wait_for_timeout(1800); shot("12k-question-zone"); ok("Zone surlignée dans la question",teal("12k-question-zone")>100,str(teal("12k-question-zone"))); g.locator(".choices button").first.click(); g.wait_for_selector(".lesson"); g.wait_for_timeout(500); g.evaluate("scrollTo(0,0)"); shot("12l-reponse-zone"); btn("Continuer",exact=True).click(); btn("Quitter").first.click(); g.locator(".sheet button",has_text="Quitter").last.click(); ok("Séance zones d'insertion",st()["log"][-1]["id"][:4]=="INS-")
     # corps mystère
     tab("Entraînement"); g.wait_for_timeout(400); shot("13-entrainement",full_page=True)
     for lv in range(4):

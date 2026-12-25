@@ -1,4 +1,4 @@
-import { ALL, BY_ID, CARDS, CHAPTERS, VESSEL_CH, VISUALS, norm, type Card, type Skill } from "../data/cards";
+import { ALL, BY_ID, CARDS, CHAPTERS, EXTRA_CH, VISUALS, norm, type Card, type Skill } from "../data/cards";
 import { recall, review, Rating, type Grade } from "./srs";
 import { DAY, type State } from "./store";
 export const shuffle = <T,>(a: T[], rnd = Math.random) => { const c = [...a]; for (let i = c.length - 1; i > 0; i--) { const j = Math.floor(rnd() * (i + 1)); [c[i], c[j]] = [c[j], c[i]]; } return c; };
@@ -13,7 +13,7 @@ export function sameAnswer(given: string, c: Card) {
   const near = (a: string, b: string) => { if (a === b) return true; if (Math.min(a.length, b.length) < 5 || Math.abs(a.length - b.length) > 1) return false; let i = 0, j = 0, e = 0; while (i < a.length && j < b.length) { if (a[i] === b[j]) { i++; j++; continue; } if (++e > 1) return false; if (a.length > b.length) i++; else if (b.length > a.length) j++; else { i++; j++; } } return e + (a.length - i) + (b.length - j) <= 1; };
   const g = words(given), w = words(c.a); return g.length === w.length && w.every(x => g.some(y => near(y, x))) && !c.d.some(d => words(d).join(" ") === g.join(" "));
 }
-export const modesFor = (c: Card, gl = true): Mode[] => c.visual ? (gl ? ["nomme", "touche"] : []) : c.multi ? ["flash", "multi", "qcm"] : c.a.length > 90 ? ["flash", "qcm"] : writable(c) ? ["flash", "qcm", "vf", "ecrit"] : ["flash", "qcm", "vf"];
+export const modesFor = (c: Card, gl = true): Mode[] => c.visual ? (!gl ? [] : c.zone ? ["nomme"] : ["nomme", "touche"]) : c.multi ? ["flash", "multi", "qcm"] : c.a.length > 90 ? ["flash", "qcm"] : writable(c) ? ["flash", "qcm", "vf", "ecrit"] : ["flash", "qcm", "vf"];
 /* ---------- Maîtrise ---------- */
 export type Mastery = "neuf" | "retravailler" | "fragile" | "maitrise";
 export const MASTERY: Record<Mastery, [string, string]> = { neuf: ["Non étudié", "○"], retravailler: ["À retravailler", "✕"], fragile: ["Fragile", "◐"], maitrise: ["Maîtrisé", "✓"] };
@@ -59,8 +59,8 @@ export function build(s: State, f: Filter, now = Date.now(), rnd = Math.random):
   else if (f.src === "all") list = shuffle(pool, rnd);
   else {
     const due = shuffle(pool.filter(c => s.srs[c.id]?.due <= now), rnd).sort((a, b) => +errs.has(b.id) - +errs.has(a.id) || recall(s.srs[a.id], now) - recall(s.srs[b.id], now));
-    // Nouvelles fiches : dans l'ordre du cours, chapitre par chapitre, avec un repérage 3D glissé toutes les 4 fiches. Nerfs et vaisseaux dépassent le cours : seulement sur demande.
-    const news = pool.filter(c => !s.srs[c.id] && !c.visual), vis = shuffle(pool.filter(c => !s.srs[c.id] && c.visual && (c.ch !== VESSEL_CH || f.chapters?.includes(VESSEL_CH) || f.mode === "nomme" || f.mode === "touche")), rnd).sort((a, b) => a.lvl - b.lvl), mix: Card[] = [];
+    // Nouvelles fiches : dans l'ordre du cours, chapitre par chapitre, avec un repérage 3D glissé toutes les 4 fiches. Nerfs, vaisseaux et zones d'insertion dépassent le cours : seulement sur demande.
+    const news = pool.filter(c => !s.srs[c.id] && !c.visual), vis = shuffle(pool.filter(c => !s.srs[c.id] && c.visual && (!EXTRA_CH.includes(c.ch) || f.chapters?.includes(c.ch) || f.mode === "nomme" || f.mode === "touche")), rnd).sort((a, b) => a.lvl - b.lvl), mix: Card[] = [];
     news.forEach((c, i) => { mix.push(c); if (i % 4 === 3 && vis.length) mix.push(vis.shift()!); }); mix.push(...vis);
     list = [...due, ...mix]; if (list.length < f.n) list.push(...shuffle(pool.filter(c => s.srs[c.id]?.due > now), rnd).sort((a, b) => recall(s.srs[a.id], now) - recall(s.srs[b.id], now)));
   }

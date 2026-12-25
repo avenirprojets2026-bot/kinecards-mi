@@ -1,5 +1,9 @@
 # Journal des modifications
 
+## 2.2.0, 25 décembre 2026
+**Ajouté** (Z-Anatomy) : zones d'insertion des muscles sur les os, origine en rouge et terminaison en bleu ; bouton « Voir ses insertions » ; chapitre « Zones d'insertion », 38 questions ; trois lèvres de la crête iliaque ; labrum, membrane obturatrice, ligaments sacro-épineux et sacro-tubéral, symphyse pubienne, fascia plantaire.
+**Changé** : 10 fiches du cours ouvrent maintenant la structure exacte en 3D. Textes inchangés.
+
 ## 2.1.0, 25 décembre 2026
 **Ajouté** : 17 nerfs, 17 artères, 13 veines (Z-Anatomy), chapitre « Nerfs & vaisseaux », bouton « Voir son nerf » sur 24 muscles, liste des muscles de chaque nerf, 47 cartes de collection.
 **Choix** : ces structures dépassent le cours transmis. Elles n'entrent donc pas dans la séance du jour, seulement si l'étudiant choisit le chapitre.

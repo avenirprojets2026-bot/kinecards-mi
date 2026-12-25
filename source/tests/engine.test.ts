@@ -1,8 +1,9 @@
 import "fake-indexeddb/auto";
 import fs from "node:fs";
 import { beforeEach, describe, expect, it } from "vitest";
-import { ALL, BY_ID, CARDS, VESSEL_CH, VISUALS, explainChoice } from "../src/data/cards";
+import { ALL, BY_ID, CARDS, VESSEL_CH, VISUALS, ZONE_CARDS, ZONE_CH, explainChoice } from "../src/data/cards";
 import { COLLECT, NERVE, S, STRUCTS } from "../src/data/structures";
+import { QUIZ_ZONES, ZONES } from "../src/data/zones";
 import { answer, build, daysToExam, index, mastery, modesFor, multiOptions, openErrors, options, sameAnswer, streak } from "../src/engine/learn";
 import { claim, missions, openBooster, tick } from "../src/engine/game";
 import { by, finish, grade, makeExam } from "../src/engine/exam";
@@ -16,7 +17,7 @@ describe("contenu", () => {
     expect(c.CARDS.length).toBe(96); const v2 = Object.fromEntries(CARDS.map(x => [x.v1, x])); for (const o of c.CARDS) { expect(v2[o.id], o.q).toBeTruthy(); expect(v2[o.id].q).toBe(o.q); expect(v2[o.id].a).toBe(o.a); if (o.x) expect(v2[o.id].why).toBe(o.x); }
   });
   it("identifiants uniques, 3 leurres distincts, une explication partout", () => { expect(new Set(ALL.map(c => c.id)).size).toBe(ALL.length); for (const c of CARDS) { expect(new Set([c.a, ...c.d]).size, c.id).toBe(4); expect(c.why.length, c.id).toBeGreaterThan(20); expect(S[c.struct], c.id).toBeTruthy(); } for (const c of VISUALS) { expect(new Set([c.a, ...c.d]).size, c.id).toBeGreaterThanOrEqual(4); } });
-  it("chaque structure a un maillage et une illustration", () => { const n = new Set(["membre-inferieur", "nerfs-vaisseaux"].flatMap(f => { const b = fs.readFileSync(`public/models/${f}.glb`); return JSON.parse(b.subarray(20, 20 + b.readUInt32LE(12)).toString()).nodes.map((x: any) => x.name as string); })); STRUCTS.forEach(s => expect(n.has(s.id), s.id).toBe(true)); expect(n.size).toBe(STRUCTS.length); COLLECT.forEach(s => expect(fs.existsSync(`public/cards/${s.id}.webp`), s.id).toBe(true)); });
+  it("chaque structure a un maillage et une illustration", () => { const n = new Set(["membre-inferieur", "nerfs-vaisseaux", "insertions-ligaments"].flatMap(f => { const b = fs.readFileSync(`public/models/${f}.glb`); return JSON.parse(b.subarray(20, 20 + b.readUInt32LE(12)).toString()).nodes.map((x: any) => x.name as string); })); STRUCTS.forEach(s => expect(n.has(s.id), s.id).toBe(true)); expect([...n].filter(x => x[1] !== "-").length).toBe(STRUCTS.length); Object.keys(ZONES).forEach(z => { expect(n.has(z), z).toBe(true); expect(z, "caractère retiré par GLTFLoader").not.toMatch(/[\[\].:\/\s]/); }); COLLECT.forEach(s => expect(fs.existsSync(`public/cards/${s.id}.webp`), s.id).toBe(true)); });
   it("les options contiennent toujours la bonne réponse", () => { for (const c of ALL) { const o = options(c); expect(o).toContain(c.a); expect(new Set(o).size).toBe(4); if (c.multi) { const m = multiOptions(c); c.multi.forEach(x => expect(m).toContain(x)); expect(new Set(m).size).toBe(m.length); } } });
   it("les corrections n'attribuent pas la bonne définition au mauvais choix", () => { const c = CARDS.find(c => c.a === "L'EIAS")!; expect(explainChoice(c, "L'EIPS")).toContain("postéro-supérieure"); expect(explainChoice(c, "zzz")).toBeNull(); });
 });
@@ -40,6 +41,8 @@ describe("séances", () => {
 describe("nerfs et vaisseaux", () => {
   it("chaque muscle relié l'est à un nerf cohérent avec sa fiche", () => { const key: Record<string, string> = { n_femoral: "fémoral", n_obturateur: "obturateur", n_gluteal_sup: "glutéal supérieur", n_sciatique: "tibial", n_tibial: "tibial", n_fibulaire_profond: "fibulaire profond", n_fibulaire_superficiel: "fibulaire superficiel", n_carre_femoral: "carré fémoral" }; for (const [m, n] of Object.entries(NERVE)) { expect(S[n].layer).toBe("nerf"); expect(S[m].n, m).toContain(key[n]); } });
   it("absents des séances du cours, présents sur demande", () => { const s = fresh(); expect(build(s, { n: 300 }).some(x => x.card.ch === VESSEL_CH)).toBe(false); expect(build(s, { n: 300, chapters: [VESSEL_CH] }).length).toBe(VISUALS.filter(v => v.ch === VESSEL_CH).length); });
+  it("zones d'insertion : sur demande, sans zone partagée, sans doublon", () => { const s = fresh(); expect(build(s, { n: 400 }).some(x => x.card.ch === ZONE_CH)).toBe(false); expect(build(s, { n: 400, chapters: [ZONE_CH] }).length).toBe(QUIZ_ZONES.length); for (const z of ["o-biceps_femoral", "t-vaste_medial", "t-grand_psoas", "t-soleaire"]) expect(QUIZ_ZONES).not.toContain(z); for (const c of ZONE_CARDS) { expect(new Set([c.a, ...c.d]).size, c.id).toBe(7); expect(modesFor(c)).toEqual(["nomme"]); } });
+  it("chaque zone est sur l'os attendu", () => { const os: Record<string, string> = { "o-iliaque": "os_coxal", "o-petit_gluteal": "os_coxal", "o-piriforme": "sacrum", "t-iliaque": "femur", "t-biceps_femoral": "fibula", "t-gracile": "tibia", "t-soleaire": "calcaneus", "t-droit_femoral": "patella", "o-long_fibulaire": "fibula", "t-carre_femoral": "femur" }; for (const [z, b] of Object.entries(os)) expect(ZONES[z], z).toContain(b); });
   it("leurres de même nature", () => { for (const c of VISUALS.filter(v => v.ch === VESSEL_CH)) for (const d of c.d) expect(COLLECT.find(x => x.fr === d)!.layer).toBe(S[c.struct].layer); });
 });
 describe("examen", () => {

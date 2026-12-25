@@ -1,6 +1,6 @@
-# Rapport de tests, version 2.1.0
+# Rapport de tests, version 2.2.0
 
-29 tests unitaires et 40 contrôles dans un navigateur : tous réussis. Navigateur utilisé : Chromium, en simulation de téléphone et sur 8 tailles d'écran.
+31 tests unitaires et 45 contrôles dans un navigateur : tous réussis. Navigateur utilisé : Chromium, en simulation de téléphone et sur 8 tailles d'écran.
 
 ## Développé et testé
 - 96 fiches identiques à la V1 (question, réponse, explication d'origine), comparées automatiquement au fichier V1.
@@ -10,7 +10,7 @@
 - Examens : note, points négatifs, réponses multiples, interruption puis reprise.
 - Boosters : 5 cartes différentes, stock, plafond, recyclage. Missions encaissées une seule fois.
 - Migration V1, export, import, effacement.
-- Atlas : toucher, recherche, isolation, couches, coloration par maîtrise. Les 94 structures interrogées sont visibles au départ de la question.
+- Atlas : toucher, recherche, isolation, couches, coloration par maîtrise. Les 100 structures et 38 zones interrogées sont visibles au départ de la question.
 - Hors connexion, 3D comprise. Repli sans WebGL.
 - Aucun débordement : 360, 390, 430, 673 (pliable ouvert), 820, 841, 844 (paysage) et 1280 px.
 - Aucune erreur JavaScript pendant le parcours.
@@ -26,15 +26,25 @@
 - Signalements : enregistrés sur l'appareil, pas envoyés.
 
 ## Non développé
-Phase 2 (suite) : insertions colorées, animations biomécaniques, glisser-déposer, trajets.
+Phase 2 (suite) : animations biomécaniques, glisser-déposer, trajets.
 Phase 3 : professeur IA, voix, import de cours. Demande un serveur et une API payante à l'usage.
 Phase 4 : comptes, synchronisation, groupes, espace professeur. Demande une base de données.
 
 ## À valider par un enseignant
-75 explications, les astuces, 28 fiches « complément », 5 fiches de repères palpatoires, les 95 fiches de l'atlas.
+75 explications, les astuces, 28 fiches « complément », 5 fiches de repères palpatoires, les 104 fiches de l'atlas.
 
 ## Précision du recalage
 Os de Z-Anatomy superposés aux nôtres : écart médian de 0,3 à 1,6 mm, 95 % des points sous 2,2 mm.
+
+## Zones d'insertion
+27 origines et 22 terminaisons, plaquées sur nos os (écart médian de 0,2 à 1,2 mm). Corrections et réserves :
+- Piriforme : la source inverse droite et gauche. La zone du bon côté a été prise.
+- Terminaisons du piriforme et du pectiné : fournies à gauche seulement, reportées à droite par symétrie.
+- Ischio-jambiers : les facettes de la source sur la tubérosité ischiatique ne suivent pas la description classique. Une zone commune est montrée, sans question.
+- Grand glutéal : partie iliaque de l'origine seulement. Biceps fémoral : chef court absent.
+- Terminaisons absentes : muscles signalés « absente du modèle » dans l'atlas. Court adducteur : aucune zone.
+
+Lisibilité : 38 questions × 5 angles mesurés, au moins 135 pixels de zone visibles à chaque fois (`scripts/mesure_zones.py`).
 
 ## Absent du modèle
 Nerf glutéal inférieur, nerfs du piriforme et de l'obturateur interne reliés, petites branches musculaires. Aucun n'a été dessiné à la main.
