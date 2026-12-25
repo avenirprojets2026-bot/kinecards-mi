@@ -1,0 +1,1945 @@
+{
+ "version": "2026.12.1",
+ "cards": [
+  {
+   "id": "OC-001",
+   "v1": "c7pwnpc",
+   "ch": "Os coxal",
+   "lvl": 1,
+   "q": "L'os coxal est-il pair ou impair ?",
+   "a": "Pair et asymétrique",
+   "d": [
+    "Impair et symétrique",
+    "Pair et symétrique",
+    "Impair et asymétrique"
+   ],
+   "skill": "forme",
+   "struct": "os_coxal",
+   "why": "Il y en a un de chaque côté, et un os coxal isolé n'a pas de plan de symétrie.",
+   "whySrc": "v1",
+   "tip": null,
+   "src": "cours"
+  },
+  {
+   "id": "OC-002",
+   "v1": "c1q60cjh",
+   "ch": "Os coxal",
+   "lvl": 1,
+   "q": "Quels sont les 3 os qui forment l'os coxal ?",
+   "a": "Ilium, ischium et pubis",
+   "d": [
+    "Ilium, sacrum et pubis",
+    "Ischium, coccyx et ilium",
+    "Pubis, fémur et ischium"
+   ],
+   "skill": "terminologie",
+   "struct": "os_coxal",
+   "why": "Ils fusionnent en Y dans l'acétabulum.",
+   "whySrc": "v1",
+   "tip": "« Is-Il-Pu » : ischium, ilium, pubis.",
+   "src": "cours"
+  },
+  {
+   "id": "OC-003",
+   "v1": "cb5ubuu",
+   "ch": "Os coxal",
+   "lvl": 2,
+   "q": "Où les 3 os de l'os coxal fusionnent-ils en Y ?",
+   "a": "Dans l'acétabulum",
+   "d": [
+    "Dans le foramen obturé",
+    "Sur la crête iliaque",
+    "À la symphyse pubienne"
+   ],
+   "skill": "situation",
+   "struct": "os_coxal",
+   "why": "L'acétabulum est le point de rencontre des trois os. Chez l'enfant, un cartilage en Y les sépare encore ; il s'ossifie ensuite.",
+   "whySrc": "ia",
+   "tip": null,
+   "src": "cours"
+  },
+  {
+   "id": "OC-004",
+   "v1": "c19uswel",
+   "ch": "Os coxal",
+   "lvl": 2,
+   "q": "Quelle est la forme de l'os coxal ?",
+   "a": "Os plat à torsion hélicoïdale",
+   "d": [
+    "Os long à double courbure",
+    "Os court à torsion hélicoïdale",
+    "Os plat en pyramide"
+   ],
+   "skill": "forme",
+   "struct": "os_coxal",
+   "why": "C'est un os plat, mais l'aile iliaque et le cadre obturateur ne sont pas dans le même plan : l'os est tordu comme une hélice.",
+   "whySrc": "ia",
+   "tip": null,
+   "src": "cours"
+  },
+  {
+   "id": "OC-005",
+   "v1": "c5noe4g",
+   "ch": "Os coxal",
+   "lvl": 1,
+   "q": "Avec quoi l'os coxal s'articule-t-il à la symphyse pubienne ?",
+   "a": "L'os coxal controlatéral",
+   "d": [
+    "La tête du fémur",
+    "L'aileron du sacrum",
+    "L'apex du coccyx"
+   ],
+   "skill": "articulation",
+   "struct": "os_coxal",
+   "why": "Les deux pubis se font face en avant, reliés par la symphyse pubienne. L'os coxal droit s'y articule donc avec le gauche.",
+   "whySrc": "ia",
+   "tip": null,
+   "src": "cours"
+  },
+  {
+   "id": "OC-006",
+   "v1": "cc1leua",
+   "ch": "Os coxal",
+   "lvl": 1,
+   "q": "Quelle surface de l'os coxal s'articule avec le sacrum ?",
+   "a": "La surface auriculaire",
+   "d": [
+    "La surface semi-lunaire",
+    "La surface quadrilatère",
+    "La fosse iliaque"
+   ],
+   "skill": "articulation",
+   "struct": "os_coxal",
+   "why": "C'est l'articulation sacro-iliaque.",
+   "whySrc": "v1",
+   "tip": "Auriculaire = en forme d'oreille. L'oreille « écoute » le sacrum.",
+   "src": "cours"
+  },
+  {
+   "id": "OC-007",
+   "v1": "c1r4kn6a",
+   "ch": "Os coxal",
+   "lvl": 1,
+   "q": "Quelle partie de l'os coxal s'articule avec le fémur ?",
+   "a": "L'acétabulum",
+   "d": [
+    "Le foramen obturé",
+    "La surface auriculaire",
+    "La tubérosité ischiatique"
+   ],
+   "skill": "articulation",
+   "struct": "os_coxal",
+   "why": "C'est l'articulation coxo-fémorale.",
+   "whySrc": "v1",
+   "tip": null,
+   "src": "cours"
+  },
+  {
+   "id": "OC-008",
+   "v1": "cvrxkej",
+   "ch": "Os coxal",
+   "lvl": 2,
+   "q": "Comment orienter un os coxal ?",
+   "a": "Crête iliaque en haut, pubis en avant",
+   "d": [
+    "Crête iliaque en haut, pubis en arrière",
+    "Crête iliaque en bas, pubis en avant",
+    "Crête iliaque en avant, pubis en haut"
+   ],
+   "skill": "situation",
+   "struct": "os_coxal",
+   "why": "La symphyse pubienne se place dans le plan médiosagittal.",
+   "whySrc": "v1",
+   "tip": null,
+   "src": "cours"
+  },
+  {
+   "id": "OC-009",
+   "v1": "cyv858d",
+   "ch": "Os coxal",
+   "lvl": 1,
+   "q": "Quel repère forme l'angle antéro-supérieur de l'os coxal ?",
+   "a": "L'EIAS",
+   "d": [
+    "L'EIPS",
+    "L'EIAI",
+    "L'épine sciatique"
+   ],
+   "skill": "terminologie",
+   "struct": "os_coxal",
+   "why": "EIAS = épine iliaque antéro-supérieure. Son nom décrit déjà sa place : en avant et en haut.",
+   "whySrc": "ia",
+   "tip": "Lis le sigle lettre par lettre : A = avant, P = postérieur, S = supérieur, I = inférieur.",
+   "src": "cours"
+  },
+  {
+   "id": "OC-010",
+   "v1": "c12qwida",
+   "ch": "Os coxal",
+   "lvl": 1,
+   "q": "Quel repère forme l'angle postéro-supérieur de l'os coxal ?",
+   "a": "L'EIPS",
+   "d": [
+    "L'EIAS",
+    "L'EIPI",
+    "L'épine pubienne"
+   ],
+   "skill": "terminologie",
+   "struct": "os_coxal",
+   "why": "EIPS = épine iliaque postéro-supérieure. Elle termine la crête iliaque en arrière.",
+   "whySrc": "ia",
+   "tip": "Lis le sigle lettre par lettre : A = avant, P = postérieur, S = supérieur, I = inférieur.",
+   "src": "cours"
+  },
+  {
+   "id": "OC-011",
+   "v1": "cnt8wlm",
+   "ch": "Os coxal",
+   "lvl": 1,
+   "q": "Quel repère forme l'angle antéro-inférieur de l'os coxal ?",
+   "a": "Le pubis et sa symphyse",
+   "d": [
+    "La tubérosité ischiatique",
+    "L'EIAI",
+    "L'épine sciatique"
+   ],
+   "skill": "situation",
+   "struct": "os_coxal",
+   "why": "Le pubis est la partie la plus basse et la plus en avant de l'os. Sa symphyse se place dans le plan médian.",
+   "whySrc": "ia",
+   "tip": null,
+   "src": "cours"
+  },
+  {
+   "id": "OC-012",
+   "v1": "c1qe6j7t",
+   "ch": "Os coxal",
+   "lvl": 1,
+   "q": "Quel repère forme l'angle postéro-inférieur de l'os coxal ?",
+   "a": "La tubérosité ischiatique",
+   "d": [
+    "Le pubis",
+    "L'EIPI",
+    "L'épine sciatique"
+   ],
+   "skill": "situation",
+   "struct": "os_coxal",
+   "why": "La tubérosité ischiatique est la partie basse et arrière de l'os : c'est sur elle que l'on s'assoit.",
+   "whySrc": "ia",
+   "tip": "Ischion = « l'os de la chaise ».",
+   "src": "cours"
+  },
+  {
+   "id": "OC-013",
+   "v1": "c1l58dwo",
+   "ch": "Os coxal",
+   "lvl": 2,
+   "q": "Quelle est la forme de la crête iliaque ?",
+   "a": "En S italique",
+   "d": [
+    "En Y",
+    "En demi-lune",
+    "En V inversé"
+   ],
+   "skill": "forme",
+   "struct": "os_coxal",
+   "why": "Une concavité antéro-médiale, puis une concavité postéro-latérale.",
+   "whySrc": "v1",
+   "tip": null,
+   "src": "cours"
+  },
+  {
+   "id": "OC-014",
+   "v1": "c1wiv3n1",
+   "ch": "Os coxal",
+   "lvl": 3,
+   "q": "Dans quel sens regarde la concavité antérieure de la crête iliaque ?",
+   "a": "Médialement",
+   "d": [
+    "Latéralement",
+    "Vers le haut",
+    "Vers le bas"
+   ],
+   "skill": "situation",
+   "struct": "os_coxal",
+   "why": "Concavité antéro-médiale, puis postéro-latérale.",
+   "whySrc": "v1",
+   "tip": null,
+   "src": "cours"
+  },
+  {
+   "id": "OC-015",
+   "v1": "cg7yvrm",
+   "ch": "Os coxal",
+   "lvl": 3,
+   "q": "Quels muscles s'insèrent sur les 3 lèvres de la crête iliaque ?",
+   "a": "Oblique externe, oblique interne et transverse",
+   "d": [
+    "Petit, moyen et grand glutéal",
+    "Iliaque, psoas et droit de l'abdomen",
+    "Obturateur externe, obturateur interne et iliaque"
+   ],
+   "skill": "insertion",
+   "struct": "os_coxal",
+   "why": "Ce sont les muscles larges de l'abdomen.",
+   "whySrc": "v1",
+   "tip": "De dehors en dedans : oblique Externe, oblique Interne, Transverse.",
+   "src": "cours"
+  },
+  {
+   "id": "OC-016",
+   "v1": "c1b06cdm",
+   "ch": "Os coxal",
+   "lvl": 3,
+   "q": "Quel muscle s'insère sur la lèvre externe de la crête iliaque ?",
+   "a": "L'oblique externe",
+   "d": [
+    "L'oblique interne",
+    "Le transverse",
+    "L'iliaque"
+   ],
+   "skill": "insertion",
+   "struct": "os_coxal",
+   "why": "L'oblique externe est le plus superficiel des trois muscles larges : il prend la lèvre la plus externe.",
+   "whySrc": "ia",
+   "tip": "De dehors en dedans : oblique Externe, oblique Interne, Transverse.",
+   "src": "cours"
+  },
+  {
+   "id": "OC-017",
+   "v1": "cin5zxp",
+   "ch": "Os coxal",
+   "lvl": 3,
+   "q": "Quel muscle s'insère sur la lèvre intermédiaire de la crête iliaque ?",
+   "a": "L'oblique interne",
+   "d": [
+    "L'oblique externe",
+    "Le transverse",
+    "Le petit glutéal"
+   ],
+   "skill": "insertion",
+   "struct": "os_coxal",
+   "why": "L'oblique interne est pris entre l'oblique externe et le transverse : il occupe donc la lèvre du milieu.",
+   "whySrc": "ia",
+   "tip": "Piège : oblique INTERNE, mais lèvre INTERMÉDIAIRE.",
+   "src": "cours"
+  },
+  {
+   "id": "OC-018",
+   "v1": "cfvkdf4",
+   "ch": "Os coxal",
+   "lvl": 3,
+   "q": "Quel muscle s'insère sur la lèvre interne de la crête iliaque ?",
+   "a": "Le transverse",
+   "d": [
+    "L'oblique externe",
+    "L'oblique interne",
+    "Le moyen glutéal"
+   ],
+   "skill": "insertion",
+   "struct": "os_coxal",
+   "why": "Le transverse est le plus profond des trois muscles larges : il prend la lèvre la plus interne.",
+   "whySrc": "ia",
+   "tip": "Piège : la lèvre interne n'est pas celle de l'oblique interne.",
+   "src": "cours"
+  },
+  {
+   "id": "OC-019",
+   "v1": "c19x393d",
+   "ch": "Os coxal",
+   "lvl": 3,
+   "q": "Quel ordre suit le bord postérieur de l'os coxal, de haut en bas ?",
+   "a": "EIPS, EIPI, grande échancrure, épine sciatique, petite échancrure",
+   "d": [
+    "EIPI, EIPS, petite échancrure, épine sciatique, grande échancrure",
+    "EIPS, EIPI, petite échancrure, épine sciatique, grande échancrure",
+    "EIPS, grande échancrure, EIPI, épine sciatique, petite échancrure"
+   ],
+   "skill": "situation",
+   "struct": "os_coxal",
+   "why": "Il se termine à la tubérosité ischiatique.",
+   "whySrc": "v1",
+   "tip": null,
+   "src": "cours"
+  },
+  {
+   "id": "OC-020",
+   "v1": "c8pxkeg",
+   "ch": "Os coxal",
+   "lvl": 2,
+   "q": "Qu'est-ce qui sépare la grande et la petite échancrure sciatique ?",
+   "a": "L'épine sciatique",
+   "d": [
+    "L'EIPI",
+    "La tubérosité ischiatique",
+    "L'EIPS"
+   ],
+   "skill": "situation",
+   "struct": "os_coxal",
+   "why": "L'épine sciatique fait saillie entre les deux échancrures : la grande est au-dessus, la petite en dessous.",
+   "whySrc": "ia",
+   "tip": null,
+   "src": "cours"
+  },
+  {
+   "id": "OC-021",
+   "v1": "ciap41l",
+   "ch": "Os coxal",
+   "lvl": 3,
+   "q": "Quel ligament s'insère sur l'épine sciatique ?",
+   "a": "Le ligament sacro-épineux",
+   "d": [
+    "Le ligament sacro-tubéral",
+    "Le ligament inguinal",
+    "Le ligament ilio-fémoral"
+   ],
+   "skill": "insertion",
+   "struct": "os_coxal",
+   "why": "Le ligament sacro-épineux va du sacrum à l'épine sciatique. Il sépare les deux échancrures et les transforme en foramens.",
+   "whySrc": "ia",
+   "tip": "Sacro-ÉPINEUX va à l'ÉPINE.",
+   "src": "cours"
+  },
+  {
+   "id": "OC-022",
+   "v1": "c177on17",
+   "ch": "Os coxal",
+   "lvl": 3,
+   "q": "Quel ligament relie le sacrum à la tubérosité ischiatique ?",
+   "a": "Le ligament sacro-tubéral",
+   "d": [
+    "Le ligament sacro-épineux",
+    "Le ligament inguinal",
+    "Le ligament pubo-fémoral"
+   ],
+   "skill": "insertion",
+   "struct": "os_coxal",
+   "why": "À ne pas confondre avec le sacro-épineux, qui va à l'épine sciatique.",
+   "whySrc": "v1",
+   "tip": "Sacro-TUBÉRal va à la TUBÉRosité.",
+   "src": "complement"
+  },
+  {
+   "id": "OC-023",
+   "v1": "c1na9skn",
+   "ch": "Os coxal",
+   "lvl": 2,
+   "q": "Où se trouve l'échancrure innommée postérieure ?",
+   "a": "Entre l'EIPS et l'EIPI",
+   "d": [
+    "Entre l'EIAS et l'EIAI",
+    "Entre l'EIPI et l'épine sciatique",
+    "Entre l'épine sciatique et l'ischium"
+   ],
+   "skill": "situation",
+   "struct": "os_coxal",
+   "why": "Une échancrure sépare toujours deux saillies. En arrière, celle-ci est entre les deux épines iliaques postérieures, supérieure et inférieure.",
+   "whySrc": "ia",
+   "tip": null,
+   "src": "cours"
+  },
+  {
+   "id": "OC-024",
+   "v1": "c1ng8oma",
+   "ch": "Os coxal",
+   "lvl": 2,
+   "q": "Qu'est-ce qui forme le bord inférieur de l'os coxal ?",
+   "a": "Les branches ischio-pubiennes",
+   "d": [
+    "Les lignes glutéales",
+    "La ligne arquée",
+    "Les lèvres de la crête iliaque"
+   ],
+   "skill": "terminologie",
+   "struct": "os_coxal",
+   "why": "Branche inférieure du pubis + branche de l'ischium.",
+   "whySrc": "v1",
+   "tip": null,
+   "src": "cours"
+  },
+  {
+   "id": "OC-025",
+   "v1": "c175ro8t",
+   "ch": "Os coxal",
+   "lvl": 3,
+   "q": "Quelle est la forme de la surface symphysaire du pubis ?",
+   "a": "Ovale à grand axe vertical",
+   "d": [
+    "Ovale à grand axe transversal",
+    "Circulaire et plane",
+    "Triangulaire à base supérieure"
+   ],
+   "skill": "forme",
+   "struct": "os_coxal",
+   "why": "Attention au piège : l'articulation sacro-coccygienne est ovale à grand axe transversal.",
+   "whySrc": "v1",
+   "tip": "Pubis Vertical, coccyx Transversal.",
+   "src": "cours"
+  },
+  {
+   "id": "OC-026",
+   "v1": "c10dt7oq",
+   "ch": "Os coxal",
+   "lvl": 3,
+   "q": "Quel ordre suit le bord antérieur de l'os coxal, de haut en bas ?",
+   "a": "EIAS, EIAI, éminence ilio-pubienne, pecten, épine pubienne",
+   "d": [
+    "EIAI, EIAS, éminence ilio-pubienne, pecten, épine pubienne",
+    "EIAS, EIAI, pecten, éminence ilio-pubienne, épine pubienne",
+    "EIAS, éminence ilio-pubienne, EIAI, épine pubienne, pecten"
+   ],
+   "skill": "situation",
+   "struct": "os_coxal",
+   "why": "L'échancrure innommée se place entre l'EIAS et l'EIAI.",
+   "whySrc": "v1",
+   "tip": null,
+   "src": "cours"
+  },
+  {
+   "id": "OC-027",
+   "v1": "c11drgn2",
+   "ch": "Os coxal",
+   "lvl": 2,
+   "q": "À quoi servent les 3 lignes glutéales ?",
+   "a": "Délimiter les insertions des muscles glutéaux",
+   "d": [
+    "Délimiter le grand et le petit bassin",
+    "Fixer les muscles de l'abdomen",
+    "Fixer la membrane obturatrice"
+   ],
+   "skill": "insertion",
+   "struct": "os_coxal",
+   "why": "Les trois lignes découpent la face externe de l'aile iliaque en territoires, un par muscle glutéal.",
+   "whySrc": "ia",
+   "tip": null,
+   "src": "cours"
+  },
+  {
+   "id": "OC-028",
+   "v1": "cy8p3nk",
+   "ch": "Os coxal",
+   "lvl": 3,
+   "q": "Quelles sont les 3 lignes glutéales ?",
+   "a": "Inférieure, antérieure et postérieure",
+   "d": [
+    "Supérieure, moyenne et inférieure",
+    "Externe, intermédiaire et interne",
+    "Médiale, latérale et postérieure"
+   ],
+   "skill": "terminologie",
+   "struct": "os_coxal",
+   "why": "Elles sont nommées selon leur position : inférieure, antérieure et postérieure. « Externe, intermédiaire, interne » désigne les lèvres de la crête iliaque.",
+   "whySrc": "ia",
+   "tip": null,
+   "src": "cours"
+  },
+  {
+   "id": "OC-029",
+   "v1": "cc3cf3z",
+   "ch": "Os coxal",
+   "lvl": 1,
+   "q": "Sur quelle face de l'os coxal se trouvent les lignes glutéales ?",
+   "a": "La face exopelvienne",
+   "d": [
+    "La face endopelvienne",
+    "Le bord antérieur",
+    "Le bord inférieur"
+   ],
+   "skill": "situation",
+   "struct": "os_coxal",
+   "why": "Exopelvienne = tournée vers l'extérieur du bassin. Les muscles glutéaux sont dehors, donc leurs lignes aussi.",
+   "whySrc": "ia",
+   "tip": "Exo = dehors, endo = dedans.",
+   "src": "cours"
+  },
+  {
+   "id": "OC-030",
+   "v1": "c1f1sagq",
+   "ch": "Os coxal",
+   "lvl": 4,
+   "q": "Où s'insère le petit glutéal sur l'aile iliaque ?",
+   "a": "Entre les lignes glutéales inférieure et antérieure",
+   "d": [
+    "Entre les lignes glutéales antérieure et postérieure",
+    "En arrière de la ligne glutéale postérieure",
+    "En dessous de la ligne glutéale inférieure"
+   ],
+   "skill": "insertion",
+   "struct": "petit_gluteal",
+   "why": "Le petit glutéal est le plus profond et le plus antérieur : il prend la zone comprise entre les lignes inférieure et antérieure.",
+   "whySrc": "ia",
+   "tip": "D'avant en arrière : petit, moyen, grand.",
+   "src": "complement"
+  },
+  {
+   "id": "OC-031",
+   "v1": "c134hf1y",
+   "ch": "Os coxal",
+   "lvl": 4,
+   "q": "Où s'insère le moyen glutéal sur l'aile iliaque ?",
+   "a": "Entre les lignes glutéales antérieure et postérieure",
+   "d": [
+    "Entre les lignes glutéales inférieure et antérieure",
+    "En arrière de la ligne glutéale postérieure",
+    "En dessous de la ligne glutéale inférieure"
+   ],
+   "skill": "insertion",
+   "struct": "moyen_gluteal",
+   "why": "Le moyen glutéal occupe la zone du milieu, entre les lignes antérieure et postérieure.",
+   "whySrc": "ia",
+   "tip": "D'avant en arrière : petit, moyen, grand.",
+   "src": "complement"
+  },
+  {
+   "id": "OC-032",
+   "v1": "czs8gc8",
+   "ch": "Os coxal",
+   "lvl": 4,
+   "q": "Où s'insère le grand glutéal sur l'aile iliaque ?",
+   "a": "En arrière de la ligne glutéale postérieure",
+   "d": [
+    "Entre les lignes glutéales antérieure et postérieure",
+    "Entre les lignes glutéales inférieure et antérieure",
+    "En avant de la ligne glutéale antérieure"
+   ],
+   "skill": "insertion",
+   "struct": "grand_gluteal",
+   "why": "Le grand glutéal est le plus postérieur : sur l'ilium, il s'insère derrière la ligne glutéale postérieure.",
+   "whySrc": "ia",
+   "tip": "D'avant en arrière : petit, moyen, grand.",
+   "src": "complement"
+  },
+  {
+   "id": "OC-033",
+   "v1": "c1kly1pn",
+   "ch": "Os coxal",
+   "lvl": 2,
+   "q": "Quel type d'articulation est la coxo-fémorale ?",
+   "a": "Énarthrose (sphéroïde)",
+   "d": [
+    "Ginglyme (trochléenne)",
+    "Symphyse",
+    "Trochoïde (à pivot)"
+   ],
+   "skill": "articulation",
+   "struct": "femur",
+   "why": "La tête du fémur est une sphère logée dans une cavité creuse. Cette forme autorise des mouvements dans les trois plans.",
+   "whySrc": "ia",
+   "tip": null,
+   "src": "cours"
+  },
+  {
+   "id": "OC-034",
+   "v1": "cjoeohm",
+   "ch": "Os coxal",
+   "lvl": 1,
+   "q": "Combien de degrés de liberté a l'articulation coxo-fémorale ?",
+   "a": "3",
+   "d": [
+    "1",
+    "2",
+    "4"
+   ],
+   "skill": "articulation",
+   "struct": "femur",
+   "why": "Trois axes, donc trois couples de mouvements : flexion/extension, abduction/adduction, rotation médiale/latérale.",
+   "whySrc": "ia",
+   "tip": null,
+   "src": "cours"
+  },
+  {
+   "id": "OC-035",
+   "v1": "ck9ea46",
+   "ch": "Os coxal",
+   "lvl": 2,
+   "q": "Quelle est la partie articulaire de l'acétabulum ?",
+   "a": "La surface semi-lunaire",
+   "d": [
+    "La fosse acétabulaire",
+    "L'incisure acétabulaire",
+    "La surface quadrilatère"
+   ],
+   "skill": "articulation",
+   "struct": "os_coxal",
+   "why": "Seule la surface semi-lunaire, en croissant, est couverte de cartilage. La fosse acétabulaire, au centre, n'est pas articulaire.",
+   "whySrc": "ia",
+   "tip": null,
+   "src": "cours"
+  },
+  {
+   "id": "OC-036",
+   "v1": "c1qs8aki",
+   "ch": "Os coxal",
+   "lvl": 2,
+   "q": "Comment s'appelle l'anneau qui borde l'acétabulum ?",
+   "a": "Le labrum (limbe acétabulaire)",
+   "d": [
+    "Le ménisque acétabulaire",
+    "La membrane obturatrice",
+    "Le pecten du pubis"
+   ],
+   "skill": "terminologie",
+   "struct": "os_coxal",
+   "why": "Le labrum est un anneau de fibrocartilage fixé au bord de l'acétabulum. Il approfondit la cavité et stabilise la tête fémorale.",
+   "whySrc": "ia",
+   "tip": null,
+   "src": "cours"
+  },
+  {
+   "id": "OC-037",
+   "v1": "cmqgpmu",
+   "ch": "Os coxal",
+   "lvl": 2,
+   "q": "Qu'est-ce qui ferme le foramen obturé ?",
+   "a": "La membrane obturatrice",
+   "d": [
+    "Le labrum acétabulaire",
+    "Le ligament inguinal",
+    "Le ligament sacro-épineux"
+   ],
+   "skill": "terminologie",
+   "struct": "os_coxal",
+   "why": "La membrane obturatrice ferme presque tout le foramen. Elle laisse un passage en haut, au niveau du sillon obturateur.",
+   "whySrc": "ia",
+   "tip": null,
+   "src": "cours"
+  },
+  {
+   "id": "OC-038",
+   "v1": "clez4wz",
+   "ch": "Os coxal",
+   "lvl": 2,
+   "q": "Quels muscles s'insèrent sur la membrane obturatrice ?",
+   "a": "Obturateur externe et obturateur interne",
+   "d": [
+    "Iliaque et psoas",
+    "Petit et moyen glutéal",
+    "Oblique externe et transverse"
+   ],
+   "skill": "insertion",
+   "struct": "obturateur_externe",
+   "why": "Un muscle sur chaque face de la membrane : l'obturateur externe dehors, l'obturateur interne dedans.",
+   "whySrc": "ia",
+   "tip": "Leur nom donne l'os, la membrane et la face.",
+   "src": "cours"
+  },
+  {
+   "id": "OC-039",
+   "v1": "c1fqmed8",
+   "ch": "Os coxal",
+   "lvl": 2,
+   "q": "Quelle ligne sépare le grand et le petit bassin ?",
+   "a": "La ligne arquée",
+   "d": [
+    "La ligne glutéale antérieure",
+    "La ligne âpre",
+    "La ligne glutéale inférieure"
+   ],
+   "skill": "situation",
+   "struct": "os_coxal",
+   "why": "La ligne arquée court sur la face endopelvienne. Au-dessus se trouve le grand bassin, en dessous le petit bassin.",
+   "whySrc": "ia",
+   "tip": null,
+   "src": "cours"
+  },
+  {
+   "id": "OC-040",
+   "v1": "ce134gj",
+   "ch": "Os coxal",
+   "lvl": 2,
+   "q": "Où se situe le petit bassin par rapport à la ligne arquée ?",
+   "a": "En dessous",
+   "d": [
+    "Au-dessus",
+    "En avant",
+    "En dehors"
+   ],
+   "skill": "situation",
+   "struct": "os_coxal",
+   "why": "Le petit bassin est l'étage inférieur, sous la ligne arquée. Le grand bassin est au-dessus, entre les ailes iliaques.",
+   "whySrc": "ia",
+   "tip": null,
+   "src": "cours"
+  },
+  {
+   "id": "OC-041",
+   "v1": "c1adjxmk",
+   "ch": "Os coxal",
+   "lvl": 1,
+   "q": "Quel muscle s'insère dans la fosse iliaque ?",
+   "a": "Le muscle iliaque",
+   "d": [
+    "Le grand psoas",
+    "L'obturateur interne",
+    "Le moyen glutéal"
+   ],
+   "skill": "insertion",
+   "struct": "iliaque",
+   "why": "Le muscle porte le nom de sa fosse. Le grand psoas, lui, vient de la colonne et ne fait que le rejoindre.",
+   "whySrc": "ia",
+   "tip": null,
+   "src": "cours"
+  },
+  {
+   "id": "OC-042",
+   "v1": "c1vdkume",
+   "ch": "Os coxal",
+   "lvl": 3,
+   "q": "Sous quel ligament le muscle iliaque rejoint-il le psoas ?",
+   "a": "Le ligament inguinal",
+   "d": [
+    "Le ligament sacro-épineux",
+    "Le ligament patellaire",
+    "Le ligament sacro-tubéral"
+   ],
+   "skill": "situation",
+   "struct": "lig_inguinal",
+   "why": "L'iliaque et le psoas passent sous le ligament inguinal pour gagner la cuisse, puis finissent ensemble sur le fémur.",
+   "whySrc": "ia",
+   "tip": null,
+   "src": "cours"
+  },
+  {
+   "id": "OC-043",
+   "v1": "c1k39wku",
+   "ch": "Os coxal",
+   "lvl": 2,
+   "q": "Où se termine le muscle ilio-psoas ?",
+   "a": "Sur le petit trochanter",
+   "d": [
+    "Sur le grand trochanter",
+    "Sur la ligne âpre",
+    "Sur la tubérosité tibiale"
+   ],
+   "skill": "insertion",
+   "struct": "iliaque",
+   "why": "L'iliaque et le psoas se terminent ensemble sur le petit trochanter, à la face postéro-médiale du fémur.",
+   "whySrc": "ia",
+   "tip": "Psoas = Petit trochanter.",
+   "src": "cours"
+  },
+  {
+   "id": "OC-044",
+   "v1": "c1efcnw3",
+   "ch": "Os coxal",
+   "lvl": 3,
+   "q": "À quoi correspond la surface quadrilatère ?",
+   "a": "Au fond de l'acétabulum, vu de l'intérieur",
+   "d": [
+    "À l'articulation avec le sacrum",
+    "À l'insertion du muscle iliaque",
+    "À la face latérale de l'aile iliaque"
+   ],
+   "skill": "situation",
+   "struct": "os_coxal",
+   "why": "La surface quadrilatère est sur la face endopelvienne, juste derrière l'acétabulum : elle en forme le fond, vu de l'intérieur.",
+   "whySrc": "ia",
+   "tip": null,
+   "src": "cours"
+  },
+  {
+   "id": "OC-045",
+   "v1": "cmxsmop",
+   "ch": "Os coxal",
+   "lvl": 2,
+   "q": "Comment décrire la mobilité de l'articulation sacro-iliaque ?",
+   "a": "Peu mobile",
+   "d": [
+    "Très mobile, à 3 degrés de liberté",
+    "Totalement fusionnée dès la naissance",
+    "Mobile en rotation uniquement"
+   ],
+   "skill": "articulation",
+   "struct": "sacrum",
+   "why": "Les surfaces sont irrégulières et tenues par des ligaments très solides. L'articulation transmet les charges plus qu'elle ne bouge.",
+   "whySrc": "ia",
+   "tip": null,
+   "src": "cours"
+  },
+  {
+   "id": "SC-001",
+   "v1": "c145guws",
+   "ch": "Sacrum & Coccyx",
+   "lvl": 1,
+   "q": "Le sacrum est-il pair ou impair ?",
+   "a": "Impair et symétrique",
+   "d": [
+    "Pair et asymétrique",
+    "Impair et asymétrique",
+    "Pair et symétrique"
+   ],
+   "skill": "forme",
+   "struct": "sacrum",
+   "why": "Le sacrum est unique et placé dans l'axe du corps. Il est donc impair et symétrique, au contraire de l'os coxal.",
+   "whySrc": "ia",
+   "tip": null,
+   "src": "cours"
+  },
+  {
+   "id": "SC-002",
+   "v1": "cmq8pkj",
+   "ch": "Sacrum & Coccyx",
+   "lvl": 1,
+   "q": "De combien de vertèbres fusionnées est fait le sacrum ?",
+   "a": "5 (S1 à S5)",
+   "d": [
+    "3 (S1 à S3)",
+    "4 (S1 à S4)",
+    "6 (S1 à S6)"
+   ],
+   "skill": "forme",
+   "struct": "sacrum",
+   "why": "Les cinq vertèbres sacrées, de S1 à S5, fusionnent en un seul os.",
+   "whySrc": "ia",
+   "tip": "5 lombaires, 5 sacrées.",
+   "src": "cours"
+  },
+  {
+   "id": "SC-003",
+   "v1": "czux0eg",
+   "ch": "Sacrum & Coccyx",
+   "lvl": 2,
+   "q": "Quelle est la forme du sacrum ?",
+   "a": "Pyramide quadrangulaire",
+   "d": [
+    "Os plat hélicoïdal",
+    "Cône à base inférieure",
+    "Cylindre aplati"
+   ],
+   "skill": "forme",
+   "struct": "sacrum",
+   "why": "Le sacrum a une base en haut, un apex en bas et quatre faces : c'est une pyramide posée sur la pointe.",
+   "whySrc": "ia",
+   "tip": null,
+   "src": "cours"
+  },
+  {
+   "id": "SC-004",
+   "v1": "c18pyg58",
+   "ch": "Sacrum & Coccyx",
+   "lvl": 2,
+   "q": "De combien de vertèbres est fait le coccyx ?",
+   "a": "3 à 5",
+   "d": [
+    "1 à 2",
+    "6 à 7",
+    "Toujours 5"
+   ],
+   "skill": "forme",
+   "struct": "sacrum",
+   "why": "Le nombre varie d'une personne à l'autre : de 3 à 5 vertèbres coccygiennes, fusionnées.",
+   "whySrc": "ia",
+   "tip": null,
+   "src": "cours"
+  },
+  {
+   "id": "SC-005",
+   "v1": "c1gzv8pn",
+   "ch": "Sacrum & Coccyx",
+   "lvl": 3,
+   "q": "Quelle est la forme de l'articulation sacro-coccygienne ?",
+   "a": "Ovale à grand axe transversal",
+   "d": [
+    "Ovale à grand axe vertical",
+    "Sphéroïde à 3 degrés de liberté",
+    "En demi-lune ouverte en bas"
+   ],
+   "skill": "forme",
+   "struct": "sacrum",
+   "why": "Le coccyx s'articule avec l'apex du sacrum.",
+   "whySrc": "v1",
+   "tip": "Pubis Vertical, coccyx Transversal.",
+   "src": "cours"
+  },
+  {
+   "id": "SC-006",
+   "v1": "c1d4oajw",
+   "ch": "Sacrum & Coccyx",
+   "lvl": 2,
+   "q": "Quel relief saille à l'avant de la base du sacrum ?",
+   "a": "Le promontoire",
+   "d": [
+    "Le hiatus sacré",
+    "La crête sacrale médiane",
+    "La corne sacrée"
+   ],
+   "skill": "situation",
+   "struct": "sacrum",
+   "why": "Le promontoire est la saillie du bord antérieur de S1, en haut et en avant du sacrum.",
+   "whySrc": "ia",
+   "tip": null,
+   "src": "cours"
+  },
+  {
+   "id": "SC-007",
+   "v1": "c1lgkeid",
+   "ch": "Sacrum & Coccyx",
+   "lvl": 2,
+   "q": "Quels éléments trouve-t-on sur la base du sacrum ?",
+   "a": "Corps de S1, promontoire, processus articulaires supérieurs, ailerons",
+   "d": [
+    "Hiatus sacré, cornes sacrées, apex et corps de S5",
+    "Crête médiane, gouttières sacrées, crêtes latérales et hiatus",
+    "Lignes transversales, apex, foramens antérieurs et cornes"
+   ],
+   "skill": "situation",
+   "struct": "sacrum",
+   "why": "La base regarde vers le haut et reçoit L5 : on y trouve le corps de S1, les processus articulaires supérieurs et les ailerons. Hiatus et cornes sont tout en bas.",
+   "whySrc": "ia",
+   "tip": null,
+   "src": "cours"
+  },
+  {
+   "id": "SC-008",
+   "v1": "c1ynpnsp",
+   "ch": "Sacrum & Coccyx",
+   "lvl": 2,
+   "q": "Que contient le canal sacré ?",
+   "a": "La queue de cheval",
+   "d": [
+    "La moelle épinière",
+    "Le nerf fémoral",
+    "Le muscle piriforme"
+   ],
+   "skill": "situation",
+   "struct": "sacrum",
+   "why": "La moelle épinière s'arrête plus haut.",
+   "whySrc": "v1",
+   "tip": "Moelle en haut, queue en bas.",
+   "src": "cours"
+  },
+  {
+   "id": "SC-009",
+   "v1": "cxatd70",
+   "ch": "Sacrum & Coccyx",
+   "lvl": 2,
+   "q": "À quel niveau la moelle épinière s'arrête-t-elle, selon le cours ?",
+   "a": "L2",
+   "d": [
+    "L5",
+    "S2",
+    "T10"
+   ],
+   "skill": "situation",
+   "struct": "l5",
+   "why": "Sous la fin de la moelle, il ne reste que des racines nerveuses : la queue de cheval. Beaucoup d'ouvrages donnent L1-L2 ; retiens la valeur de ton cours pour l'examen.",
+   "whySrc": "ia",
+   "tip": null,
+   "src": "cours"
+  },
+  {
+   "id": "SC-010",
+   "v1": "c6xh8n4",
+   "ch": "Sacrum & Coccyx",
+   "lvl": 2,
+   "q": "Combien de paires de foramens sacrés antérieurs y a-t-il ?",
+   "a": "4",
+   "d": [
+    "3",
+    "5",
+    "6"
+   ],
+   "skill": "forme",
+   "struct": "sacrum",
+   "why": "5 vertèbres fusionnées laissent 4 espaces.",
+   "whySrc": "v1",
+   "tip": null,
+   "src": "cours"
+  },
+  {
+   "id": "SC-011",
+   "v1": "c130wf83",
+   "ch": "Sacrum & Coccyx",
+   "lvl": 1,
+   "q": "Quelle est la courbure de la face antérieure du sacrum ?",
+   "a": "Concave",
+   "d": [
+    "Convexe",
+    "Plane",
+    "En S italique"
+   ],
+   "skill": "forme",
+   "struct": "sacrum",
+   "why": "La face antérieure est tournée vers le petit bassin, qu'elle agrandit par sa concavité.",
+   "whySrc": "ia",
+   "tip": "CONcave = creux, côté CONtenu du bassin.",
+   "src": "cours"
+  },
+  {
+   "id": "SC-012",
+   "v1": "c1bro1o0",
+   "ch": "Sacrum & Coccyx",
+   "lvl": 1,
+   "q": "Quelle est la courbure de la face postérieure du sacrum ?",
+   "a": "Convexe",
+   "d": [
+    "Concave",
+    "Plane",
+    "En S italique"
+   ],
+   "skill": "forme",
+   "struct": "sacrum",
+   "why": "La face postérieure bombe vers l'arrière. C'est elle que l'on sent sous la peau.",
+   "whySrc": "ia",
+   "tip": null,
+   "src": "cours"
+  },
+  {
+   "id": "SC-013",
+   "v1": "c1dfji6u",
+   "ch": "Sacrum & Coccyx",
+   "lvl": 3,
+   "q": "Où se trouvent les lignes transversales du sacrum ?",
+   "a": "Sur la face antérieure",
+   "d": [
+    "Sur la face postérieure",
+    "Sur la base",
+    "Dans le canal sacré"
+   ],
+   "skill": "situation",
+   "struct": "sacrum",
+   "why": "Ces lignes marquent la soudure entre les corps des vertèbres sacrées. Les corps sont en avant, donc les lignes aussi.",
+   "whySrc": "ia",
+   "tip": null,
+   "src": "cours"
+  },
+  {
+   "id": "SC-014",
+   "v1": "c1qhhfck",
+   "ch": "Sacrum & Coccyx",
+   "lvl": 4,
+   "q": "Quel ordre suit la face postérieure du sacrum, du milieu vers le côté ?",
+   "a": "Crête médiane, gouttière, crête intermédiaire, foramens, crête latérale",
+   "d": [
+    "Crête médiane, foramens, crête intermédiaire, gouttière, crête latérale",
+    "Crête latérale, gouttière, crête intermédiaire, foramens, crête médiane",
+    "Gouttière, crête médiane, foramens, crête intermédiaire, crête latérale"
+   ],
+   "skill": "situation",
+   "struct": "sacrum",
+   "why": "Pars du milieu : la crête médiane (processus épineux), la gouttière, la crête intermédiaire (processus articulaires), les foramens, puis la crête latérale (processus transverses).",
+   "whySrc": "ia",
+   "tip": null,
+   "src": "cours"
+  },
+  {
+   "id": "SC-015",
+   "v1": "c1ixmcye",
+   "ch": "Sacrum & Coccyx",
+   "lvl": 2,
+   "q": "Qu'est-ce qui encadre le hiatus sacré ?",
+   "a": "Les cornes sacrées",
+   "d": [
+    "Les ailerons sacrés",
+    "Les crêtes latérales",
+    "Les processus articulaires supérieurs"
+   ],
+   "skill": "situation",
+   "struct": "sacrum",
+   "why": "Les deux cornes sacrées bordent le hiatus sacré à droite et à gauche. Ce sont elles que l'on repère à la palpation.",
+   "whySrc": "ia",
+   "tip": null,
+   "src": "cours"
+  },
+  {
+   "id": "SC-016",
+   "v1": "c6f56ro",
+   "ch": "Sacrum & Coccyx",
+   "lvl": 1,
+   "q": "Où se trouve le hiatus sacré ?",
+   "a": "À l'extrémité inférieure du sacrum",
+   "d": [
+    "Sur la base du sacrum",
+    "Sur la face antérieure du sacrum",
+    "Sur l'aileron du sacrum"
+   ],
+   "skill": "situation",
+   "struct": "sacrum",
+   "why": "Le hiatus est l'ouverture inférieure du canal sacré, juste au-dessus du coccyx.",
+   "whySrc": "ia",
+   "tip": null,
+   "src": "cours"
+  },
+  {
+   "id": "PI-001",
+   "v1": "c1s8z7fw",
+   "ch": "Pied & Arches",
+   "lvl": 1,
+   "q": "Combien d'arches plantaires compte le pied ?",
+   "a": "3",
+   "d": [
+    "1",
+    "2",
+    "5"
+   ],
+   "skill": "forme",
+   "struct": "metatarsiens",
+   "why": "Le pied repose sur trois arches qui forment une voûte : médiale, latérale et antérieure.",
+   "whySrc": "ia",
+   "tip": null,
+   "src": "cours"
+  },
+  {
+   "id": "PI-002",
+   "v1": "cenljfa",
+   "ch": "Pied & Arches",
+   "lvl": 2,
+   "q": "Quelles sont les arches du pied ?",
+   "a": "Médiale, latérale et antérieure",
+   "d": [
+    "Médiale, latérale et postérieure",
+    "Antérieure, moyenne et postérieure",
+    "Supérieure, inférieure et latérale"
+   ],
+   "skill": "terminologie",
+   "struct": "metatarsiens",
+   "why": "Deux arches longitudinales, médiale et latérale, et une arche transversale à l'avant. Il n'y a pas d'arche « postérieure ».",
+   "whySrc": "ia",
+   "tip": null,
+   "src": "cours"
+  },
+  {
+   "id": "PI-003",
+   "v1": "cx9rutg",
+   "ch": "Pied & Arches",
+   "lvl": 2,
+   "q": "Où se trouve l'arche antérieure du pied ?",
+   "a": "Entre les têtes métatarsiennes",
+   "d": [
+    "Entre le calcanéus et le talus",
+    "Entre les deux malléoles",
+    "Entre les phalanges distales"
+   ],
+   "skill": "situation",
+   "struct": "metatarsiens",
+   "why": "L'arche antérieure relie les têtes des métatarsiens, donc à l'avant du pied, juste derrière les orteils.",
+   "whySrc": "ia",
+   "tip": null,
+   "src": "cours"
+  },
+  {
+   "id": "PI-004",
+   "v1": "c18vy9ec",
+   "ch": "Pied & Arches",
+   "lvl": 1,
+   "q": "Quel est l'autre nom de l'arche interne du pied ?",
+   "a": "L'arche médiale",
+   "d": [
+    "L'arche latérale",
+    "L'arche antérieure",
+    "L'arche distale"
+   ],
+   "skill": "terminologie",
+   "struct": "metatarsiens",
+   "why": "Interne et médial veulent dire la même chose : du côté du plan médian. C'est le côté du gros orteil.",
+   "whySrc": "ia",
+   "tip": null,
+   "src": "cours"
+  },
+  {
+   "id": "PI-005",
+   "v1": "c1uct27z",
+   "ch": "Pied & Arches",
+   "lvl": 2,
+   "q": "Quelles structures amortissent les chocs dans le pied ?",
+   "a": "Le fascia plantaire et les ligaments",
+   "d": [
+    "Le ligament patellaire et les ménisques",
+    "La membrane obturatrice et le labrum",
+    "Le tractus ilio-tibial et le tendon quadricipital"
+   ],
+   "skill": "fonction",
+   "struct": "lig_plantaire_long",
+   "why": "Le fascia plantaire et les ligaments se tendent quand la voûte s'aplatit, puis rendent l'énergie : ils travaillent comme un ressort.",
+   "whySrc": "ia",
+   "tip": null,
+   "src": "cours"
+  },
+  {
+   "id": "PI-006",
+   "v1": "co8nb28",
+   "ch": "Pied & Arches",
+   "lvl": 1,
+   "q": "Quels sont les rôles du pied cités dans le cours ?",
+   "a": "Équilibre, adaptation au sol et amortissement",
+   "d": [
+    "Équilibre, extension du genou et amortissement",
+    "Rotation de hanche et adaptation au sol",
+    "Protection de la queue de cheval et équilibre"
+   ],
+   "skill": "fonction",
+   "struct": "calcaneus",
+   "why": "Le pied doit porter le corps, s'adapter au relief du sol et absorber les chocs.",
+   "whySrc": "ia",
+   "tip": null,
+   "src": "cours"
+  },
+  {
+   "id": "PA-001",
+   "v1": "crz884a",
+   "ch": "Anatomie palpatoire",
+   "lvl": 2,
+   "q": "Où chercher les cornes du sacrum et le hiatus sacré ?",
+   "a": "Juste au-dessus du pli interfessier",
+   "d": [
+    "Juste sous l'EIAS",
+    "Au milieu de la crête iliaque",
+    "En dehors du grand trochanter"
+   ],
+   "skill": "palpation",
+   "struct": "sacrum",
+   "why": "À environ 1 travers de doigt au-dessus du pli : deux petites butées osseuses encadrent un creux. Décubitus ventral ou assis.",
+   "whySrc": "v1",
+   "tip": null,
+   "src": "v1"
+  },
+  {
+   "id": "PA-002",
+   "v1": "ccqsgc2",
+   "ch": "Anatomie palpatoire",
+   "lvl": 1,
+   "q": "Où palper le coccyx ?",
+   "a": "Dans le prolongement du hiatus sacré, vers le bas",
+   "d": [
+    "Au-dessus de la base du sacrum",
+    "En dehors de l'EIPS",
+    "En avant de la tubérosité ischiatique"
+   ],
+   "skill": "palpation",
+   "struct": "sacrum",
+   "why": "Décubitus ventral. Petite pièce osseuse mobile, souvent sensible.",
+   "whySrc": "v1",
+   "tip": null,
+   "src": "v1"
+  },
+  {
+   "id": "PA-003",
+   "v1": "cqsuca6",
+   "ch": "Anatomie palpatoire",
+   "lvl": 3,
+   "q": "Peut-on palper directement la grande échancrure sciatique ?",
+   "a": "Non, elle est trop profonde",
+   "d": [
+    "Oui, juste sous la peau",
+    "Oui, en pince bidigitale",
+    "Non, elle est cachée par le pubis"
+   ],
+   "skill": "palpation",
+   "struct": "os_coxal",
+   "why": "Décubitus ventral. La distance exacte en travers de doigts est à compléter avec ton cours.",
+   "whySrc": "v1",
+   "tip": null,
+   "src": "v1"
+  },
+  {
+   "id": "PA-004",
+   "v1": "c1ln22me",
+   "ch": "Anatomie palpatoire",
+   "lvl": 1,
+   "q": "Comment palper l'EIAS ?",
+   "a": "Suivre la crête iliaque vers l'avant, puis pincer",
+   "d": [
+    "Suivre la crête iliaque vers l'arrière, puis pincer",
+    "Descendre le long de la face interne de cuisse",
+    "Remonter depuis le pli interfessier"
+   ],
+   "skill": "palpation",
+   "struct": "os_coxal",
+   "why": "Prise bidigitale entre pouce et index, en décubitus dorsal ou debout.",
+   "whySrc": "v1",
+   "tip": null,
+   "src": "v1"
+  },
+  {
+   "id": "PA-005",
+   "v1": "c7fz7ib",
+   "ch": "Anatomie palpatoire",
+   "lvl": 2,
+   "q": "Où chercher l'EIAI ?",
+   "a": "En profondeur, sous l'EIAS",
+   "d": [
+    "En surface, au-dessus de l'EIAS",
+    "En profondeur, sous l'EIPS",
+    "En surface, sur le pubis"
+   ],
+   "skill": "palpation",
+   "struct": "os_coxal",
+   "why": "À environ 4 travers de doigts sous l'EIAS. Une légère antéversion du bassin aide.",
+   "whySrc": "v1",
+   "tip": null,
+   "src": "v1"
+  },
+  {
+   "id": "MU-001",
+   "v1": "c1e4qhow",
+   "ch": "Muscles",
+   "struct": "droit_femoral",
+   "whySrc": "ia",
+   "tip": "Le seul chef du quadriceps qui croise la hanche.",
+   "src": "complement",
+   "lvl": 3,
+   "q": "Insertions du muscle Droit fémoral ?",
+   "a": "EIAI et sillon supra-acétabulaire → patella, puis tubérosité tibiale",
+   "d": [
+    "Tubérosité ischiatique (bord latéral) → crête intertrochantérique",
+    "EIAS et partie antérieure de la crête iliaque → tractus ilio-tibial, puis tubercule de Gerdy",
+    "Corps et branche inférieure du pubis → partie supérieure de la ligne âpre"
+   ],
+   "skill": "insertion",
+   "why": "C'est le seul chef du quadriceps qui part du bassin. Il croise donc deux articulations : la hanche et le genou."
+  },
+  {
+   "id": "MU-002",
+   "v1": "ccls2p5",
+   "ch": "Muscles",
+   "struct": "droit_femoral",
+   "whySrc": "ia",
+   "tip": "Le seul chef du quadriceps qui croise la hanche.",
+   "src": "complement",
+   "lvl": 2,
+   "q": "Innervation du muscle Droit fémoral ?",
+   "a": "Nerf fémoral (L2, L3, L4)",
+   "d": [
+    "Nerf du carré fémoral (L4, L5, S1)",
+    "Nerf glutéal supérieur (L4, L5, S1)",
+    "Nerf obturateur (L2, L3, L4)"
+   ],
+   "skill": "innervation",
+   "why": "Tout le quadriceps dépend du nerf fémoral."
+  },
+  {
+   "id": "MU-003",
+   "v1": "clzobch",
+   "ch": "Muscles",
+   "struct": "droit_femoral",
+   "whySrc": "ia",
+   "tip": "Le seul chef du quadriceps qui croise la hanche.",
+   "src": "complement",
+   "lvl": 2,
+   "q": "Actions du muscle Droit fémoral ?",
+   "a": "Flexion de hanche, Extension de genou",
+   "d": [
+    "Rotation latérale de hanche, Adduction de hanche",
+    "Abduction de hanche, Flexion de hanche, Rotation médiale de hanche",
+    "Adduction de hanche, Flexion de hanche"
+   ],
+   "multi": [
+    "Flexion de hanche",
+    "Extension de genou"
+   ],
+   "skill": "action",
+   "why": "Il passe en avant de la hanche et en avant du genou : il fléchit la première et étend le second."
+  },
+  {
+   "id": "PA-006",
+   "v1": "c150d20d",
+   "ch": "Anatomie palpatoire",
+   "struct": "droit_femoral",
+   "whySrc": "ia",
+   "tip": null,
+   "src": "complement",
+   "lvl": 3,
+   "q": "Comment palper le muscle Droit fémoral ?",
+   "a": "Sur le dos, jambe tendue : le patient écrase ta main sous son genou. La corde musculaire descend au milieu de la cuisse, entre les vastes, jusqu'à la patella.",
+   "d": [
+    "Sur le ventre, genou plié à 90° : doigts entre la tubérosité ischiatique et le grand trochanter, puis résiste à la rotation latérale.",
+    "À plat ou en pince, juste sous l'EIAS, sur le côté externe de la cuisse. Il se tend en rotation médiale de hanche.",
+    "Sur le dos, hanche et genou légèrement fléchis : en profondeur, en haut de la face interne de la cuisse."
+   ],
+   "skill": "palpation",
+   "why": "Pour palper un muscle, on le fait travailler contre résistance : il durcit et se distingue de ses voisins."
+  },
+  {
+   "id": "MU-004",
+   "v1": "c5xjejj",
+   "ch": "Muscles",
+   "struct": "carre_femoral",
+   "whySrc": "ia",
+   "tip": "Carré, court, horizontal : un rotateur latéral.",
+   "src": "complement",
+   "lvl": 3,
+   "q": "Insertions du muscle Carré fémoral ?",
+   "a": "Tubérosité ischiatique (bord latéral) → crête intertrochantérique",
+   "d": [
+    "EIAS et partie antérieure de la crête iliaque → tractus ilio-tibial, puis tubercule de Gerdy",
+    "Corps et branche inférieure du pubis → partie supérieure de la ligne âpre",
+    "Corps et branche inférieure du pubis → face médiale du tibia (patte d'oie)"
+   ],
+   "skill": "insertion",
+   "why": "Il est presque horizontal, entre la tubérosité ischiatique et l'arrière du fémur, sous les jumeaux."
+  },
+  {
+   "id": "MU-005",
+   "v1": "c1ds65pi",
+   "ch": "Muscles",
+   "struct": "carre_femoral",
+   "whySrc": "ia",
+   "tip": "Carré, court, horizontal : un rotateur latéral.",
+   "src": "complement",
+   "lvl": 2,
+   "q": "Innervation du muscle Carré fémoral ?",
+   "a": "Nerf du carré fémoral (L4, L5, S1)",
+   "d": [
+    "Nerf glutéal supérieur (L4, L5, S1)",
+    "Nerf obturateur (L2, L3, L4)",
+    "Nerf sciatique (L4 à S3)"
+   ],
+   "skill": "innervation",
+   "why": "Il a son propre nerf, qui porte son nom."
+  },
+  {
+   "id": "MU-006",
+   "v1": "c1gij70e",
+   "ch": "Muscles",
+   "struct": "carre_femoral",
+   "whySrc": "ia",
+   "tip": "Carré, court, horizontal : un rotateur latéral.",
+   "src": "complement",
+   "lvl": 2,
+   "q": "Actions du muscle Carré fémoral ?",
+   "a": "Rotation latérale de hanche, Adduction de hanche",
+   "d": [
+    "Abduction de hanche, Flexion de hanche, Rotation médiale de hanche",
+    "Adduction de hanche, Flexion de hanche",
+    "Adduction de hanche, Flexion de genou, Rotation médiale de genou"
+   ],
+   "multi": [
+    "Rotation latérale de hanche",
+    "Adduction de hanche"
+   ],
+   "skill": "action",
+   "why": "Placé derrière la hanche, il tire le fémur vers l'arrière : la cuisse tourne en dehors."
+  },
+  {
+   "id": "PA-007",
+   "v1": "cy4nwo2",
+   "ch": "Anatomie palpatoire",
+   "struct": "carre_femoral",
+   "whySrc": "ia",
+   "tip": null,
+   "src": "complement",
+   "lvl": 3,
+   "q": "Comment palper le muscle Carré fémoral ?",
+   "a": "Sur le ventre, genou plié à 90° : doigts entre la tubérosité ischiatique et le grand trochanter, puis résiste à la rotation latérale.",
+   "d": [
+    "À plat ou en pince, juste sous l'EIAS, sur le côté externe de la cuisse. Il se tend en rotation médiale de hanche.",
+    "Sur le dos, hanche et genou légèrement fléchis : en profondeur, en haut de la face interne de la cuisse.",
+    "Une fine corde le long du bord interne de la cuisse, jusqu'à la patte d'oie. Elle ressort en adduction résistée."
+   ],
+   "skill": "palpation",
+   "why": "Pour palper un muscle, on le fait travailler contre résistance : il durcit et se distingue de ses voisins."
+  },
+  {
+   "id": "MU-007",
+   "v1": "c1pakjtq",
+   "ch": "Muscles",
+   "struct": "tfl",
+   "whySrc": "ia",
+   "tip": "TFL, moyen et petit glutéal : même nerf, même abduction.",
+   "src": "complement",
+   "lvl": 3,
+   "q": "Insertions du muscle Tenseur du fascia lata ?",
+   "a": "EIAS et partie antérieure de la crête iliaque → tractus ilio-tibial, puis tubercule de Gerdy",
+   "d": [
+    "Corps et branche inférieure du pubis → partie supérieure de la ligne âpre",
+    "Corps et branche inférieure du pubis → face médiale du tibia (patte d'oie)",
+    "Ligne intertrochantérique et lèvre médiale de la ligne âpre → bord médial de la patella"
+   ],
+   "skill": "insertion",
+   "why": "Il part en avant de l'aile iliaque et se prolonge par le tractus ilio-tibial, jusqu'au tibia."
+  },
+  {
+   "id": "MU-008",
+   "v1": "ctn3ivb",
+   "ch": "Muscles",
+   "struct": "tfl",
+   "whySrc": "ia",
+   "tip": "TFL, moyen et petit glutéal : même nerf, même abduction.",
+   "src": "complement",
+   "lvl": 2,
+   "q": "Innervation du muscle Tenseur du fascia lata ?",
+   "a": "Nerf glutéal supérieur (L4, L5, S1)",
+   "d": [
+    "Nerf obturateur (L2, L3, L4)",
+    "Nerf fémoral (L2, L3, L4)",
+    "Nerf sciatique (L4 à S3)"
+   ],
+   "skill": "innervation",
+   "why": "Il partage son nerf avec le moyen et le petit glutéal : les trois abducteurs de la hanche."
+  },
+  {
+   "id": "MU-009",
+   "v1": "c1by2cgv",
+   "ch": "Muscles",
+   "struct": "tfl",
+   "whySrc": "ia",
+   "tip": "TFL, moyen et petit glutéal : même nerf, même abduction.",
+   "src": "complement",
+   "lvl": 2,
+   "q": "Actions du muscle Tenseur du fascia lata ?",
+   "a": "Abduction de hanche, Flexion de hanche, Rotation médiale de hanche",
+   "d": [
+    "Adduction de hanche, Flexion de hanche",
+    "Adduction de hanche, Flexion de genou, Rotation médiale de genou",
+    "Extension de genou, Stabilisation médiale de la patella"
+   ],
+   "multi": [
+    "Abduction de hanche",
+    "Flexion de hanche",
+    "Rotation médiale de hanche"
+   ],
+   "skill": "action",
+   "why": "Il est en avant et en dehors de la hanche : flexion, abduction et rotation médiale."
+  },
+  {
+   "id": "PA-008",
+   "v1": "c1ibexab",
+   "ch": "Anatomie palpatoire",
+   "struct": "tfl",
+   "whySrc": "ia",
+   "tip": null,
+   "src": "complement",
+   "lvl": 3,
+   "q": "Comment palper le muscle Tenseur du fascia lata ?",
+   "a": "À plat ou en pince, juste sous l'EIAS, sur le côté externe de la cuisse. Il se tend en rotation médiale de hanche.",
+   "d": [
+    "Sur le dos, hanche et genou légèrement fléchis : en profondeur, en haut de la face interne de la cuisse.",
+    "Une fine corde le long du bord interne de la cuisse, jusqu'à la patte d'oie. Elle ressort en adduction résistée.",
+    "Juste au-dessus et en dedans de la patella. Il descend plus bas que le vaste latéral."
+   ],
+   "skill": "palpation",
+   "why": "Pour palper un muscle, on le fait travailler contre résistance : il durcit et se distingue de ses voisins."
+  },
+  {
+   "id": "MU-010",
+   "v1": "c1mxu73s",
+   "ch": "Muscles",
+   "struct": "court_adducteur",
+   "whySrc": "ia",
+   "tip": "Obturateur = adducteurs.",
+   "src": "complement",
+   "lvl": 3,
+   "q": "Insertions du muscle Court adducteur ?",
+   "a": "Corps et branche inférieure du pubis → partie supérieure de la ligne âpre",
+   "d": [
+    "Corps et branche inférieure du pubis → face médiale du tibia (patte d'oie)",
+    "Ligne intertrochantérique et lèvre médiale de la ligne âpre → bord médial de la patella",
+    "EIAI et sillon supra-acétabulaire → patella, puis tubérosité tibiale"
+   ],
+   "skill": "insertion",
+   "why": "Il va du pubis à la partie haute de la ligne âpre, caché derrière le pectiné et le long adducteur."
+  },
+  {
+   "id": "MU-011",
+   "v1": "c15mljr5",
+   "ch": "Muscles",
+   "struct": "court_adducteur",
+   "whySrc": "ia",
+   "tip": "Obturateur = adducteurs.",
+   "src": "complement",
+   "lvl": 2,
+   "q": "Innervation du muscle Court adducteur ?",
+   "a": "Nerf obturateur (L2, L3, L4)",
+   "d": [
+    "Nerf fémoral (L2, L3, L4)",
+    "Nerf du carré fémoral (L4, L5, S1)",
+    "Nerf glutéal supérieur (L4, L5, S1)"
+   ],
+   "skill": "innervation",
+   "why": "Le nerf obturateur est celui de la loge médiale de la cuisse, donc des adducteurs."
+  },
+  {
+   "id": "MU-012",
+   "v1": "c1oz1s7t",
+   "ch": "Muscles",
+   "struct": "court_adducteur",
+   "whySrc": "ia",
+   "tip": "Obturateur = adducteurs.",
+   "src": "complement",
+   "lvl": 2,
+   "q": "Actions du muscle Court adducteur ?",
+   "a": "Adduction de hanche, Flexion de hanche",
+   "d": [
+    "Adduction de hanche, Flexion de genou, Rotation médiale de genou",
+    "Extension de genou, Stabilisation médiale de la patella",
+    "Flexion de hanche, Extension de genou"
+   ],
+   "multi": [
+    "Adduction de hanche",
+    "Flexion de hanche"
+   ],
+   "skill": "action",
+   "why": "Il ramène la cuisse vers le plan médian. Comme il part en avant de la hanche, il aide aussi à la fléchir."
+  },
+  {
+   "id": "PA-009",
+   "v1": "cytigw5",
+   "ch": "Anatomie palpatoire",
+   "struct": "court_adducteur",
+   "whySrc": "ia",
+   "tip": null,
+   "src": "complement",
+   "lvl": 3,
+   "q": "Comment palper le muscle Court adducteur ?",
+   "a": "Sur le dos, hanche et genou légèrement fléchis : en profondeur, en haut de la face interne de la cuisse.",
+   "d": [
+    "Une fine corde le long du bord interne de la cuisse, jusqu'à la patte d'oie. Elle ressort en adduction résistée.",
+    "Juste au-dessus et en dedans de la patella. Il descend plus bas que le vaste latéral.",
+    "Sur le dos, jambe tendue : le patient écrase ta main sous son genou. La corde musculaire descend au milieu de la cuisse, entre les vastes, jusqu'à la patella."
+   ],
+   "skill": "palpation",
+   "why": "Pour palper un muscle, on le fait travailler contre résistance : il durcit et se distingue de ses voisins."
+  },
+  {
+   "id": "MU-013",
+   "v1": "csdanht",
+   "ch": "Muscles",
+   "struct": "gracile",
+   "whySrc": "ia",
+   "tip": "Patte d'oie : Sartorius, Gracile, semi-Tendineux.",
+   "src": "complement",
+   "lvl": 3,
+   "q": "Insertions du muscle Gracile ?",
+   "a": "Corps et branche inférieure du pubis → face médiale du tibia (patte d'oie)",
+   "d": [
+    "Ligne intertrochantérique et lèvre médiale de la ligne âpre → bord médial de la patella",
+    "EIAI et sillon supra-acétabulaire → patella, puis tubérosité tibiale",
+    "Tubérosité ischiatique (bord latéral) → crête intertrochantérique"
+   ],
+   "skill": "insertion",
+   "why": "C'est le seul adducteur qui dépasse le genou. Il finit sur la patte d'oie avec le sartorius et le semi-tendineux."
+  },
+  {
+   "id": "MU-014",
+   "v1": "cfl6wjs",
+   "ch": "Muscles",
+   "struct": "gracile",
+   "whySrc": "ia",
+   "tip": "Patte d'oie : Sartorius, Gracile, semi-Tendineux.",
+   "src": "complement",
+   "lvl": 2,
+   "q": "Innervation du muscle Gracile ?",
+   "a": "Nerf obturateur (L2, L3)",
+   "d": [
+    "Nerf fémoral (L2, L3, L4)",
+    "Nerf du carré fémoral (L4, L5, S1)",
+    "Nerf glutéal supérieur (L4, L5, S1)"
+   ],
+   "skill": "innervation",
+   "why": "Comme les autres adducteurs, il dépend du nerf obturateur."
+  },
+  {
+   "id": "MU-015",
+   "v1": "cooqqvk",
+   "ch": "Muscles",
+   "struct": "gracile",
+   "whySrc": "ia",
+   "tip": "Patte d'oie : Sartorius, Gracile, semi-Tendineux.",
+   "src": "complement",
+   "lvl": 2,
+   "q": "Actions du muscle Gracile ?",
+   "a": "Adduction de hanche, Flexion de genou, Rotation médiale de genou",
+   "d": [
+    "Extension de genou, Stabilisation médiale de la patella",
+    "Flexion de hanche, Extension de genou",
+    "Rotation latérale de hanche, Adduction de hanche"
+   ],
+   "multi": [
+    "Adduction de hanche",
+    "Flexion de genou",
+    "Rotation médiale de genou"
+   ],
+   "skill": "action",
+   "why": "Il croise le genou : en plus de l'adduction de hanche, il fléchit le genou et le tourne en dedans."
+  },
+  {
+   "id": "PA-010",
+   "v1": "c1lbp7kc",
+   "ch": "Anatomie palpatoire",
+   "struct": "gracile",
+   "whySrc": "ia",
+   "tip": null,
+   "src": "complement",
+   "lvl": 3,
+   "q": "Comment palper le muscle Gracile ?",
+   "a": "Une fine corde le long du bord interne de la cuisse, jusqu'à la patte d'oie. Elle ressort en adduction résistée.",
+   "d": [
+    "Juste au-dessus et en dedans de la patella. Il descend plus bas que le vaste latéral.",
+    "Sur le dos, jambe tendue : le patient écrase ta main sous son genou. La corde musculaire descend au milieu de la cuisse, entre les vastes, jusqu'à la patella.",
+    "Sur le ventre, genou plié à 90° : doigts entre la tubérosité ischiatique et le grand trochanter, puis résiste à la rotation latérale."
+   ],
+   "skill": "palpation",
+   "why": "Pour palper un muscle, on le fait travailler contre résistance : il durcit et se distingue de ses voisins."
+  },
+  {
+   "id": "MU-016",
+   "v1": "cq67lcn",
+   "ch": "Muscles",
+   "struct": "vaste_medial",
+   "whySrc": "ia",
+   "tip": "Les vastes n'agissent que sur le genou.",
+   "src": "complement",
+   "lvl": 3,
+   "q": "Insertions du muscle Vaste médial ?",
+   "a": "Ligne intertrochantérique et lèvre médiale de la ligne âpre → bord médial de la patella",
+   "d": [
+    "EIAI et sillon supra-acétabulaire → patella, puis tubérosité tibiale",
+    "Tubérosité ischiatique (bord latéral) → crête intertrochantérique",
+    "EIAS et partie antérieure de la crête iliaque → tractus ilio-tibial, puis tubercule de Gerdy"
+   ],
+   "skill": "insertion",
+   "why": "Il part de la face médiale du fémur et finit sur le bord médial de la patella."
+  },
+  {
+   "id": "MU-017",
+   "v1": "c1irzk5q",
+   "ch": "Muscles",
+   "struct": "vaste_medial",
+   "whySrc": "ia",
+   "tip": "Les vastes n'agissent que sur le genou.",
+   "src": "complement",
+   "lvl": 2,
+   "q": "Innervation du muscle Vaste médial ?",
+   "a": "Nerf fémoral (L2, L3, L4)",
+   "d": [
+    "Nerf du carré fémoral (L4, L5, S1)",
+    "Nerf glutéal supérieur (L4, L5, S1)",
+    "Nerf obturateur (L2, L3, L4)"
+   ],
+   "skill": "innervation",
+   "why": "Tout le quadriceps dépend du nerf fémoral."
+  },
+  {
+   "id": "MU-018",
+   "v1": "c10f9cly",
+   "ch": "Muscles",
+   "struct": "vaste_medial",
+   "whySrc": "ia",
+   "tip": "Les vastes n'agissent que sur le genou.",
+   "src": "complement",
+   "lvl": 2,
+   "q": "Actions du muscle Vaste médial ?",
+   "a": "Extension de genou, Stabilisation médiale de la patella",
+   "d": [
+    "Flexion de hanche, Extension de genou",
+    "Rotation latérale de hanche, Adduction de hanche",
+    "Abduction de hanche, Flexion de hanche, Rotation médiale de hanche"
+   ],
+   "multi": [
+    "Extension de genou",
+    "Stabilisation médiale de la patella"
+   ],
+   "skill": "action",
+   "why": "Il ne part pas du bassin : il n'agit que sur le genou. Ses fibres basses retiennent la patella en dedans."
+  },
+  {
+   "id": "PA-011",
+   "v1": "c1jaetfu",
+   "ch": "Anatomie palpatoire",
+   "struct": "vaste_medial",
+   "whySrc": "ia",
+   "tip": null,
+   "src": "complement",
+   "lvl": 3,
+   "q": "Comment palper le muscle Vaste médial ?",
+   "a": "Juste au-dessus et en dedans de la patella. Il descend plus bas que le vaste latéral.",
+   "d": [
+    "Sur le dos, jambe tendue : le patient écrase ta main sous son genou. La corde musculaire descend au milieu de la cuisse, entre les vastes, jusqu'à la patella.",
+    "Sur le ventre, genou plié à 90° : doigts entre la tubérosité ischiatique et le grand trochanter, puis résiste à la rotation latérale.",
+    "À plat ou en pince, juste sous l'EIAS, sur le côté externe de la cuisse. Il se tend en rotation médiale de hanche."
+   ],
+   "skill": "palpation",
+   "why": "Pour palper un muscle, on le fait travailler contre résistance : il durcit et se distingue de ses voisins."
+  }
+ ],
+ "gloss": {
+  "EIAS": "épine iliaque antéro-supérieure, en avant et en haut",
+  "EIPS": "épine iliaque postéro-supérieure, en arrière et en haut",
+  "EIAI": "épine iliaque antéro-inférieure, sous l'EIAS",
+  "EIPI": "épine iliaque postéro-inférieure, sous l'EIPS",
+  "épine sciatique": "saillie entre la grande et la petite échancrure sciatique",
+  "épine pubienne": "petite saillie du bord antérieur, près de la symphyse",
+  "tubérosité ischiatique": "partie basse et arrière de l'os coxal, celle de l'assise",
+  "foramen obturé": "grand orifice sous l'acétabulum, fermé par la membrane obturatrice",
+  "crête iliaque": "bord supérieur de l'os coxal",
+  "symphyse pubienne": "articulation entre les deux pubis",
+  "surface semi-lunaire": "partie articulaire de l'acétabulum",
+  "surface quadrilatère": "fond de l'acétabulum, vu de l'intérieur du bassin",
+  "fosse iliaque": "grande dépression de la face interne de l'aile iliaque",
+  "surface auriculaire": "zone d'articulation avec le sacrum",
+  "fosse acétabulaire": "centre non articulaire de l'acétabulum",
+  "incisure acétabulaire": "échancrure du bord inférieur de l'acétabulum",
+  "ligament sacro-tubéral": "va du sacrum à la tubérosité ischiatique",
+  "ligament sacro-épineux": "va du sacrum à l'épine sciatique",
+  "ligament inguinal": "tendu de l'EIAS à l'épine pubienne",
+  "ligament ilio-fémoral": "renforce l'avant de la hanche",
+  "ligament pubo-fémoral": "va du pubis au fémur, sous la hanche",
+  "ligament patellaire": "va de la patella à la tubérosité tibiale",
+  "oblique externe": "lèvre externe de la crête iliaque",
+  "oblique interne": "lèvre intermédiaire de la crête iliaque",
+  "transverse": "lèvre interne de la crête iliaque",
+  "grand psoas": "vient de la colonne lombaire",
+  "obturateur interne": "face interne de la membrane obturatrice",
+  "moyen glutéal": "face externe de l'aile iliaque",
+  "petit glutéal": "face externe de l'aile iliaque, en avant",
+  "iliaque": "occupe la fosse iliaque",
+  "lignes glutéales": "face externe de l'aile iliaque",
+  "ligne arquée": "limite entre grand et petit bassin",
+  "ligne âpre": "crête de la face postérieure du fémur",
+  "ligne glutéale antérieure": "sépare les territoires du petit et du moyen glutéal",
+  "ligne glutéale inférieure": "limite basse du petit glutéal",
+  "face endopelvienne": "face interne, tournée vers le bassin",
+  "bord antérieur": "de l'EIAS à l'épine pubienne",
+  "bord inférieur": "formé par les branches ischio-pubiennes",
+  "ginglyme": "charnière à un seul axe, comme le coude",
+  "trochoïde": "pivot à un seul axe",
+  "symphyse": "os unis par un fibrocartilage, très peu mobiles",
+  "labrum": "anneau fibrocartilagineux de l'acétabulum",
+  "membrane obturatrice": "ferme le foramen obturé",
+  "pecten": "crête du bord antérieur du pubis",
+  "ménisque": "fibrocartilage du genou, absent de la hanche",
+  "grand trochanter": "saillie latérale du fémur, où finissent les glutéaux moyen et petit",
+  "tubérosité tibiale": "fin du ligament patellaire, sur le tibia",
+  "hiatus sacré": "ouverture basse du canal sacré",
+  "crête sacrale médiane": "relief médian de la face postérieure",
+  "corne sacrée": "borde le hiatus sacré, en bas",
+  "ailerons sacrés": "parties latérales de la base du sacrum",
+  "crêtes latérales": "bord externe de la face postérieure",
+  "processus articulaires supérieurs": "sur la base, pour L5",
+  "base du sacrum": "extrémité supérieure, sous L5",
+  "moelle épinière": "s'arrête au niveau lombaire haut",
+  "nerf fémoral": "naît du plexus lombaire, passe en avant de la hanche",
+  "piriforme": "muscle qui part de la face antérieure du sacrum",
+  "calcanéus": "os du talon",
+  "malléoles": "saillies de la cheville",
+  "phalanges distales": "bout des orteils",
+  "arche latérale": "côté du petit orteil",
+  "arche antérieure": "entre les têtes métatarsiennes",
+  "tractus ilio-tibial": "bandelette latérale de la cuisse"
+ },
+ "owner": {
+  "EIAI et sillon supra-acétabulaire → patella, puis tubérosité tibiale": "insertions du muscle Droit fémoral",
+  "Nerf fémoral (L2, L3, L4)": "nerf de : Droit fémoral, Vaste médial",
+  "Flexion de hanche, Extension de genou": "actions du muscle Droit fémoral",
+  "Sur le dos, jambe tendue : le patient écrase ta main sous son genou. La corde musculaire descend au milieu de la cuisse, entre les vastes, jusqu'à la patella.": "palpation du muscle Droit fémoral",
+  "Tubérosité ischiatique (bord latéral) → crête intertrochantérique": "insertions du muscle Carré fémoral",
+  "Nerf du carré fémoral (L4, L5, S1)": "nerf de : Carré fémoral",
+  "Rotation latérale de hanche, Adduction de hanche": "actions du muscle Carré fémoral",
+  "Sur le ventre, genou plié à 90° : doigts entre la tubérosité ischiatique et le grand trochanter, puis résiste à la rotation latérale.": "palpation du muscle Carré fémoral",
+  "EIAS et partie antérieure de la crête iliaque → tractus ilio-tibial, puis tubercule de Gerdy": "insertions du muscle Tenseur du fascia lata",
+  "Nerf glutéal supérieur (L4, L5, S1)": "nerf de : Tenseur du fascia lata",
+  "Abduction de hanche, Flexion de hanche, Rotation médiale de hanche": "actions du muscle Tenseur du fascia lata",
+  "À plat ou en pince, juste sous l'EIAS, sur le côté externe de la cuisse. Il se tend en rotation médiale de hanche.": "palpation du muscle Tenseur du fascia lata",
+  "Corps et branche inférieure du pubis → partie supérieure de la ligne âpre": "insertions du muscle Court adducteur",
+  "Nerf obturateur (L2, L3, L4)": "nerf de : Court adducteur",
+  "Adduction de hanche, Flexion de hanche": "actions du muscle Court adducteur",
+  "Sur le dos, hanche et genou légèrement fléchis : en profondeur, en haut de la face interne de la cuisse.": "palpation du muscle Court adducteur",
+  "Corps et branche inférieure du pubis → face médiale du tibia (patte d'oie)": "insertions du muscle Gracile",
+  "Nerf obturateur (L2, L3)": "nerf de : Gracile",
+  "Adduction de hanche, Flexion de genou, Rotation médiale de genou": "actions du muscle Gracile",
+  "Une fine corde le long du bord interne de la cuisse, jusqu'à la patte d'oie. Elle ressort en adduction résistée.": "palpation du muscle Gracile",
+  "Ligne intertrochantérique et lèvre médiale de la ligne âpre → bord médial de la patella": "insertions du muscle Vaste médial",
+  "Extension de genou, Stabilisation médiale de la patella": "actions du muscle Vaste médial",
+  "Juste au-dessus et en dedans de la patella. Il descend plus bas que le vaste latéral.": "palpation du muscle Vaste médial"
+ }
+}
